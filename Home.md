@@ -1,1 +1,1 @@
-Welcome to the SVJanalysis_wiki wiki!
+Welcome to the SVJanalysis wiki!
