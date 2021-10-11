@@ -1,1 +1,1 @@
-Welcome to the SVJanalysis wiki!
+Welcome to the [SVJanalysis](https://github.com/jniedzie/SVJanalysis) wiki!
