@@ -13,7 +13,7 @@ PFNanoAODSuper can be then be read to:
 
 ## Batch submission
 Any code can be run interactively or jobs can be sent using [SLURM](https://wiki.chipp.ch/twiki/bin/view/CmsTier3/SlurmUsage) from the PSI T3 `t3ui02.psi.ch` or [HTCondor](https://batchdocs.web.cern.ch/local/index.html) from `lxplus`. In any directory, you will find:
-* `runXYZ.sh` which is an example command line to run the code interactively
+* `run*.sh` which is an example command line to run the code interactively
 * `batch/` directory with all information for submitting jobs (more information at ???)
 
 # Workflow
