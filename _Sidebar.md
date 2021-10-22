@@ -1,6 +1,6 @@
 * [Home](https://github.com/jniedzie/SVJanalysis_wiki/wiki)
 * [Framework workflow](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Framework-workflow)
-* [Create a Coffea virtual environment](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Create-a-Coffea-virtual-environment)
+* [Create-SVJ-virtual-environment](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Create-SVJ-virtual-environment)
 * [Coffea vs. RDataFrames](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Coffea-vs.-RDataFrame)
 * [Pre-selection](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Pre-selection)
 * [Make histograms](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Make-histograms)
