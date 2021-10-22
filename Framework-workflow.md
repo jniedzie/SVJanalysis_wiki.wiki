@@ -1,10 +1,19 @@
 # Overview
 
+## Programming language, packages and environments
+The repository is based on Python 3. It was developed using Python 3.8.    
+Most of the analysis stages are performed using `awkward-array` (aka `ak`), and packages based on `ak`, such as `uproot` and `coffea`.     
+The Machine Learning (ML) framework included in this repo is based on tensorflow.
+
+To run the different workflow stages to prepare `PFNanoAODSuper` (see below), we recommend creating a Python virtual environment. Instructions can be found at [Create-a-Coffea-virtual-environment](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Create-a-Coffea-virtual-environment).    
+
+To run the ML framework, we recommend creating a Python virtual environment. Instruction can be found at ???.
+
+
 ## Preparation of analysis files
 This framework produces/converts, reads and analyses ROOT NTuples in the PFNanoAOD_106X_v02 format.   
 Some minimal new information are added to PFNanoAOD (cross-section, transverse mass, substructure variables, ...) before pre-selection.   
 PFNanoAOD are then skimmed and many new branches are added to produced analysis files dubbed `PFNanoAODSuper`.    
-All this processing is done using `awkward-array` (aka `ak`) and packages based on `ak`, such as `uproot` and `coffea`.     
 
 ## Analysis
 PFNanoAODSuper can be then be read to:
@@ -16,7 +25,9 @@ Any code can be run interactively or jobs can be sent using [SLURM](https://wiki
 * `run*.sh` which is an example command line to run the code interactively
 * `batch/` directory with all information for submitting jobs (more information at ???)
 
+
 # Workflow
+
 ## Obtaining PFNanoAOD
 * If your input files are Delphes files, then it can be converted to PFNanoAOD using [convertToPFnano](https://github.com/jniedzie/SVJanalysis/tree/main/convertToPFNano)
 * If your inout files are CMSSW mini AOD, then you can produce PFNanoAOD using [PFNanoAODProduction](https://github.com/jniedzie/SVJanalysis/tree/main/PFNanoAODProduction)
