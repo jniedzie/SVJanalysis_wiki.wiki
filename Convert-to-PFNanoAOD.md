@@ -1,3 +1,7 @@
+Currently, only Delples files can be converted in PFNanoAOD format.   
+When the association between jet and jet candidates does not exist, a simple delta R matching is used.   
+In addition to creating the `Events` trees, this code also creates a `Metadata` tree with branch `OriginalFormat` to keep track of the file origin.
+
 ### Usage
 ```
 usage: convertToSuperPFNano.py [-h] -i INPUTFILES -o OUTPUT [-c CHUNK_SIZE] [-m MAX_CHUNKS] [-n N_WORKERS]
