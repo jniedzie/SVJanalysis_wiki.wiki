@@ -1,5 +1,5 @@
 ### Installation
-You need to have Coffea installed in your Python setup. See here how to [create a Coffea virtual environment](https://github.com/jniedzie/SVJanalysis/wiki/Create-a-Coffea-virtual-environment).
+You need to have Coffea installed in your Python setup. See here how to [create SVJ virtual environment](Create-SVJ-virtual-environment).
 
 ### Running
 
