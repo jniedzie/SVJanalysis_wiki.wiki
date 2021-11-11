@@ -1,1 +1,29 @@
-This is a placeholder.
+### Overview
+The pre-selections to apply must be defined in a script having a function called `process`.
+An example can be found [here](https://github.com/eth-svj/SVJanalysis/blob/main/preSelection/tChannelPreSelection.py).
+
+### Usage
+usage: makePreSelection.py [-h] -i INPUT_FILE_NAME -o OUTPUT_FILE_NAME [-c CHUNK_SIZE]
+                           [-m MAX_CHUNKS] [-n N_WORKERS] -p PROCESS_MODULE_NAME [-debug]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -i INPUT_FILE_NAME, --input_file_name INPUT_FILE_NAME
+                        Input ROOT file name
+  -o OUTPUT_FILE_NAME, --output_file_name OUTPUT_FILE_NAME
+                        Output ROOT file name
+  -c CHUNK_SIZE, --chunk_size CHUNK_SIZE
+                        Size of the data chunks (default=100000)
+  -m MAX_CHUNKS, --max_chunks MAX_CHUNKS
+                        Maximum number of chunks to process, no flag means no maximum
+  -n N_WORKERS, --n_workers N_WORKERS
+                        Number of worker nodes (default=4)
+  -p PROCESS_MODULE_NAME, --process_module_name PROCESS_MODULE_NAME
+                        Script with a process function defining the coffea process (without
+                        .py)
+  -debug, --debug       Debug mode
+
+### Output
+The output skimmed ROOT files have the same trees as the input ROOT files with the following updates:
+* `Events`: contains now only events passing event-level cuts and objects passing object-level cuts
+* `Cutflow`: number of events (sum of generator weights) after each cut are added to the tree
