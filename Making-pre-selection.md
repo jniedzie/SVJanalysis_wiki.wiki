@@ -3,6 +3,7 @@ The pre-selections to apply must be defined in a script having a function called
 An example can be found [here](https://github.com/eth-svj/SVJanalysis/blob/main/preSelection/tChannelPreSelection.py).
 
 ### Usage
+```
 usage: makePreSelection.py [-h] -i INPUT_FILE_NAME -o OUTPUT_FILE_NAME [-c CHUNK_SIZE]
                            [-m MAX_CHUNKS] [-n N_WORKERS] -p PROCESS_MODULE_NAME [-debug]
 
@@ -22,6 +23,7 @@ optional arguments:
                         Script with a process function defining the coffea process (without
                         .py)
   -debug, --debug       Debug mode
+```
 
 ### Output
 The output skimmed ROOT files have the same trees as the input ROOT files with the following updates:
