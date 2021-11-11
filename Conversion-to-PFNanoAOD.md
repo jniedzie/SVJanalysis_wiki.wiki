@@ -4,16 +4,15 @@ In addition to creating the `Events` trees, this code also creates a `Metadata` 
 
 ### Usage
 ```
-usage: convertToSuperPFNano.py [-h] -i INPUTFILES -o OUTPUT [-c CHUNK_SIZE] [-m MAX_CHUNKS] [-n N_WORKERS]
-                               [-debug]
+usage: convertToSuperPFNano.py [-h] -i INPUT_FILE_NAME -o OUTPUT_FILE_NAME [-c CHUNK_SIZE]
+                               [-m MAX_CHUNKS] [-n N_WORKERS] [-debug]
 
 optional arguments:
   -h, --help            show this help message and exit
-  -i INPUTFILES, --inputFiles INPUTFILES
-                        Format: Comma separated list of files or txt file with
-                        list of file (1 file name per line)
-  -o OUTPUT, --output OUTPUT
-                        Output ROOT file
+  -i INPUT_FILE_NAME, --input_file_name INPUT_FILE_NAME
+                        Input ROOT file name
+  -o OUTPUT_FILE_NAME, --output_file_name OUTPUT_FILE_NAME
+                        Output ROOT file name
   -c CHUNK_SIZE, --chunk_size CHUNK_SIZE
                         Size of the data chunks (default=100000)
   -m MAX_CHUNKS, --max_chunks MAX_CHUNKS
