@@ -7,33 +7,52 @@ If you need to install `conda`, go to https://conda.io/projects/conda/en/latest/
 ### Create virtual environment
 You can run the following commands or write them to `makeSVJEnv.sh` and `source makeSVJEnv.sh`.
 ```bash
-prefix=${PWD}/svj
+name=svj
 
-echo -e "\n=== Create Python 3.8 environment ==="
-echo "Location: ${prefix}"
-conda create --prefix ${prefix} python=3.8
+echo -e "\n=== Create Python 3.8 environment with name ${name} ==="
+conda create --name ${name} python=3.8
 
-echo -e "\n=== Activate ${prefix} ==="
-conda activate ${prefix}
+echo -e "\n=== Activate ${name} ==="
+conda activate ${name}
 
-echo -e "\n=== Installing coffea ==="
-conda install -c conda-forge coffea
+# For I/O and array manipulations
 echo -e "\n=== Installing xrootd ==="
 conda install -c conda-forge xrootd
-echo -e "\n=== Installing awkward ==="  # Should already be installed with coffea
+echo -e "\n=== Installing coffea ==="
+conda install -c conda-forge coffea">=0.7.8"
+echo -e "\n=== Installing awkward ==="
 conda install -c conda-forge awkward
-echo -e "\n=== Installing uproot ==="  # Should already be installed with coffea
+echo -e "\n=== Installing uproot ==="
 conda install -c conda-forge uproot
-echo -e "\n=== Installing uproot3 ==="  # Should already be installed with coffea
+echo -e "\n=== Installing uproot3 ==="
 conda install -c conda-forge uproot3
-echo -e "\n=== Installing pandas ==="
-conda install -c anaconda pandas
+
+# For plotting
 echo -e "\n=== Installing matplotlib ==="
 conda install -c conda-forge matplotlib
+echo -e "\n=== Installing mplhep ==="
+pip install mplhep
 echo -e "\n=== Installing seaborn ==="
 conda install -c anaconda seaborn
+
+# For the ML framework
+echo -e "\n=== Installing scikit-learn ==="
+conda install -c anaconda scikit-learn
+echo -e "\n=== Installing pandas ==="
+conda install -c anaconda pandas
+echo -e "\n=== Installing tensorflow ==="
+echo "Check tensorflow version! Tenserflow 2 needed!"
+conda install -c conda-forge tensorflow
+echo -e "\n=== Installing keras ==="
+conda install -c conda-forge keras
+echo -e "\n=== Installing braceexpand ==="
+conda install -c conda-forge braceexpand
+
+# For EFP
 echo -e "\n=== Installing energyflow ==="
 pip install energyflow
+
+# Also install ROOT for plotting
 echo -e "\n=== Installing ROOT ==="
 conda install -c conda-forge root
 ```
@@ -47,7 +66,7 @@ conda activate svj
 
 It is also possible to do:
 ```
-source ${PWD}/svj/bin/activate
+source <path_to_the_env>/svj/bin/activate
 ```
 
 At the end, you can deactivate the virtual env:
