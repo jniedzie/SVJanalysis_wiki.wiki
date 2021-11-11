@@ -5,7 +5,7 @@ The repository is based on Python 3. It was developed using Python 3.8.
 Most of the analysis stages are performed using `awkward-array` (aka `ak`), and packages based on `ak`, such as `uproot` and `coffea`.     
 The Machine Learning (ML) framework included in this repo is based on tensorflow.
 
-To run the different workflow stages to prepare `PFNanoAODSuper` (see below), we recommend creating a Python virtual environment. Instructions can be found at [Create-SVJ-virtual-environment](Create-SVJ-virtual-environment).    
+To run the different workflow stages to prepare `PFNanoAODSuper` (see below), we recommend creating a Python virtual environment. Instructions can be found at [Creating-SVJ-virtual-environment](Creating-SVJ-virtual-environment).    
 
 To run the ML framework, we recommend creating a Python virtual environment. Instruction can be found at ???.
 
@@ -29,15 +29,15 @@ Any code can be run interactively or jobs can be sent using [SLURM](https://wiki
 # Workflow
 
 ## Obtaining PFNanoAOD
-* If your input files are Delphes files, then it can be converted to PFNanoAOD using [convertToPFnano](https://github.com/jniedzie/SVJanalysis/tree/main/convertToPFNano)
-* If your inout files are CMSSW mini AOD, then you can produce PFNanoAOD using [PFNanoAODProduction](https://github.com/jniedzie/SVJanalysis/tree/main/PFNanoAODProduction)
+* If your input files are Delphes files, then it can be converted to PFNanoAOD using the [converter to PFNanoAOD](Conversion-to-PFNanoAOD)
+* If your inout files are CMSSW mini AOD, then you can produce PFNanoAOD using the [PFNanoAOD production code](PFNanoAOD-production-from-CMSSW-MiniAOD)
 
 ## Addition of minimal information before pre-selection
 Some minimal information is first added to the PFNanoAOD before pre-selection.   
-This currently done by [PFNanoAODExtensionProducer](https://github.com/jniedzie/SVJanalysis/tree/main/PFNanoAODExtensionProducer) but will be soon superseded by a generalisation of [branchesProducer](https://github.com/jniedzie/SVJanalysis/tree/main/branchesProducer).
+This currently done by a [PFNanoAODExtensionProducer](Extending-PFNanoAOD-with-minimal-information) but will be soon superseded by a generalisation of [branchesProducer](https://github.com/jniedzie/SVJanalysis/tree/main/branchesProducer).
 
 ## Pre-selection
-Pre-selection is done in [preSelection](https://github.com/jniedzie/SVJanalysis/tree/main/preSelection).
+Pre-selection is done in [preSelection](Making-pre-selection).
 
 ## Addition of new variables
 New variables, such as `ptD`, `EFPs`, `MT` are added as new branches to the `Events` tree by the [branchesProducer](https://github.com/jniedzie/SVJanalysis/tree/main/branchesProducer).
