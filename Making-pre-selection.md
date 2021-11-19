@@ -1,4 +1,4 @@
-Code in directory: (preSelection)[https://github.com/eth-svj/SVJanalysis/tree/main/preSelection]
+Code in directory: [preSelection](https://github.com/eth-svj/SVJanalysis/tree/main/preSelection)
 
 ### Overview
 The pre-selections to apply must be defined in a script having a function called `process`. The `-p` flag should point to this script (without the `.py` extension).    
