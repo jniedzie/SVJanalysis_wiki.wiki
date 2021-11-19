@@ -1,8 +1,19 @@
-Code in directory: [preSelection](https://github.com/eth-svj/SVJanalysis/tree/main/preSelection)
+Code in directory [preSelection](https://github.com/eth-svj/SVJanalysis/tree/main/preSelection)
 
 ### Overview
-The pre-selections to apply must be defined in a script having a function called `process`. The `-p` flag should point to this script (without the `.py` extension).    
-An example can be found [here](https://github.com/eth-svj/SVJanalysis/blob/main/preSelection/tChannelPreSelection.py).
+The pre-selections to apply must be defined in a script having a function called `process`. The `-p` flag should point to this script (without the `.py` extension).   
+An example can be found [here](https://github.com/eth-svj/SVJanalysis/blob/main/preSelection/tChannelPreSelection.py).    
+The pre-selection can be easily performed by using high-level syntax:
+```python
+events.filter_collection("Jet", (events.Jet_pt > 30) & (abs(events.Jet_eta) < 2.4) & (events.Jet_jetId == 6))
+events.filter(events.nJet >= 2, inplace=True)
+```
+
+The cut flow information can be easily updated using high-level syntax:
+```python
+update_cut_flow(accumulator, "2GoodAk4Jets", events)
+```
+
 
 ### Usage
 ```
