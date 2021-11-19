@@ -1,6 +1,6 @@
+### Overview
 Code in directory [preSelection](https://github.com/eth-svj/SVJanalysis/tree/main/preSelection)
 
-### Overview
 The pre-selections to apply must be defined in a script having a function called `process`. The `-p` flag should point to this script (without the `.py` extension).   
 An example can be found [here](https://github.com/eth-svj/SVJanalysis/blob/main/preSelection/tChannelPreSelection.py).    
 The pre-selection can be easily performed by using high-level syntax:
