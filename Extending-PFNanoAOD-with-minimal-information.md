@@ -3,7 +3,7 @@ Code in directory: `PFNanoAODExtensionProducer`
 This code adds a few information needed before proceeding with pre-selection, addition of new branches and further analysis:
 * cross-section in `Metadata/GenCrossSection`
 * initial cut flow table `CutFlow` with branches `Initial` and `Final`
-* if the original file was a PFNanoAOD, `Metadata/OriginalFormat`
+* if the original file is a PFNanoAOD, `Metadata/OriginalFormat`
 
 ### Usage
 Latest usage from `python makePFNanoAODExtension.py -h`.
