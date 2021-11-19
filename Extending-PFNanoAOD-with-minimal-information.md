@@ -8,8 +8,9 @@ This code adds a few information needed before proceeding with pre-selection, ad
 ### Usage
 Latest usage from `python makePFNanoAODExtension.py -h`.
 ```
-usage: makePFNanoAODExtension.py [-h] -i INPUT_FILE_NAME -o OUTPUT_FILE_NAME [-c CHUNK_SIZE] [-m MAX_CHUNKS] [-n N_WORKERS] [--skip_bad_files]
-                                 [-e {iterative,futures,dask/condor,dask/slurm}] [-voms VOMS] -xsec GEN_CROSS_SECTION [-debug]
+usage: makePFNanoAODExtension.py [-h] -i INPUT_FILE_NAME -o OUTPUT_FILE_NAME [-c CHUNK_SIZE] [-m MAX_CHUNKS]
+                                 [-n N_WORKERS] [--skip_bad_files] [-e {iterative,futures,dask/condor,dask/slurm}]
+                                 [-voms VOMS] -xsec GEN_CROSS_SECTION [-debug]
 
 optional arguments:
   -h, --help            show this help message and exit
