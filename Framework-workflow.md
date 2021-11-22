@@ -34,7 +34,7 @@ Any code can be run interactively or jobs can be sent using [SLURM](https://wiki
 
 ## Addition of minimal information before pre-selection
 Some minimal information is first added to the PFNanoAOD before pre-selection.   
-This currently done by a [PFNanoAODExtensionProducer](Extending-PFNanoAOD-with-minimal-information) but will be soon superseded by a generalisation of [branchesProducer](https://github.com/jniedzie/SVJanalysis/tree/main/branchesProducer).
+This currently done by a [PFNanoAODExtensionProducer](Extending-PFNanoAOD-with-minimal-information) but will be soon superseded by a generalisation of [branchesProducer](Producing-branches).
 
 ## Pre-selection
 Pre-selection is done in [preSelection](Making-pre-selection).
