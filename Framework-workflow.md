@@ -45,4 +45,4 @@ New variables, such as `ptD`, `EFPs`, `MT` are added as new branches to the `Eve
 1D and 2D histograms can be produced using the [1D and 2D histogram producers](Producing-histograms).
 
 ### Drawing plots
-Stacked plots can be made following instructions in [Plotting-tools](Plotting-tools).
+Stacked plots can be made following instructions in [Plotting tools](Plotting-tools).
