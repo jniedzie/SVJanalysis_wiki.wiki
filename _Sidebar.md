@@ -12,6 +12,7 @@
 * [Extending PFNanoAOD with minimal information](Extending-PFNanoAOD-with-minimal-information)
 * [Making pre-selection](Making-pre-selection)
 * [Producing branches](Producing-branches)
+* [Merging NTuples](Merging NTuples)
 
 ### Making plots
 * [Producing histograms](Producing-histograms)
