@@ -20,12 +20,6 @@ echo -e "\n=== Installing xrootd ==="
 conda install -c conda-forge xrootd
 echo -e "\n=== Installing coffea ==="
 conda install -c conda-forge coffea">=0.7.8"
-echo -e "\n=== Installing awkward ==="
-conda install -c conda-forge awkward
-echo -e "\n=== Installing uproot ==="
-conda install -c conda-forge uproot
-echo -e "\n=== Installing uproot3 ==="
-conda install -c conda-forge uproot3
 
 # For plotting
 echo -e "\n=== Installing matplotlib ==="
@@ -36,6 +30,7 @@ echo -e "\n=== Installing seaborn ==="
 conda install -c anaconda seaborn
 
 # For job submission
+echo -e "\n=== Installing dask-jobqueue ==="
 conda install dask-jobqueue -c conda-forge
 
 # For the ML framework
