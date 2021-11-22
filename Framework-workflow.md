@@ -10,11 +10,12 @@ To run the different workflow stages to prepare `PFNanoAODSuper` (see below) and
 ## Preparation of analysis files
 This framework produces/converts, reads and analyses ROOT NTuples in the PFNanoAOD_106X_v02 format.   
 Some minimal new information are added to PFNanoAOD (cross-section, transverse mass, substructure variables, ...) before pre-selection.   
-PFNanoAOD are then skimmed and many new branches are added to produced analysis files dubbed `PFNanoAODSuper`.    
+PFNanoAOD are then skimmed and many new branches are added to produce analysis files dubbed `PFNanoAODSuper`.    
 
 ## Analysis
 PFNanoAODSuper can be then be read to:
 * produce 1D and 2D histograms
+* make stack plots
 * train models defined in the ML framework.    
 
 ## Batch submission
