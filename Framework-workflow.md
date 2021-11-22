@@ -40,7 +40,7 @@ This currently done by a [PFNanoAODExtensionProducer](Extending-PFNanoAOD-with-m
 Pre-selection is done in [preSelection](Making-pre-selection).
 
 ## Addition of new variables
-New variables, such as `ptD`, `EFPs`, `MT` are added as new branches to the `Events` tree by the [branchesProducer](https://github.com/jniedzie/SVJanalysis/tree/main/branchesProducer).
+New variables, such as `ptD`, `EFPs`, `MT` are added as new branches to the `Events` tree by the [branchesProducer](Producing-branches).
 
 ## Histogram production
-1D and 2D histograms can be produced using [TO DO](?).
+1D and 2D histograms can be produced using the [1D and 2D histogram producers](Producing-histograms).
