@@ -13,7 +13,7 @@ Some minimal new information are added to PFNanoAOD (cross-section, transverse m
 PFNanoAOD are then skimmed and many new branches are added to produce analysis files dubbed `PFNanoAODSuper`.    
 
 ## Analysis
-PFNanoAODSuper can be then be read to:
+`PFNanoAOD` files can be then be read to:
 * produce 1D and 2D histograms
 * make stack plots
 * train models defined in the ML framework.    
@@ -28,7 +28,7 @@ Any code can be run interactively or jobs can be sent using [SLURM](https://wiki
 
 ## Obtaining PFNanoAOD
 * If your input files are Delphes files, then it can be converted to PFNanoAOD using the [converter to PFNanoAOD](Conversion-to-PFNanoAOD)
-* If your input files are CMSSW mini AOD, then you can produce PFNanoAOD using the [PFNanoAOD production code](PFNanoAOD-production-from-CMSSW-MiniAOD)
+* If your input files are CMSSW MiniAOD, then you can produce PFNanoAOD using the [PFNanoAOD production code](PFNanoAOD-production-from-CMSSW-MiniAOD)
 
 ## Addition of minimal information before pre-selection
 Some minimal information is first added to the PFNanoAOD before pre-selection.   
@@ -40,5 +40,9 @@ Pre-selection is done in [preSelection](Making-pre-selection).
 ## Addition of new variables
 New variables, such as `ptD`, `EFPs`, `MT` are added as new branches to the `Events` tree by the [branchesProducer](Producing-branches).
 
-## Histogram production
+## Making plots
+### Histogram production
 1D and 2D histograms can be produced using the [1D and 2D histogram producers](Producing-histograms).
+
+### Drawing plots
+Stacked plots can be made following instructions in [Plotting-tools](Plotting-tools).
