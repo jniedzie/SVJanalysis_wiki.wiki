@@ -30,7 +30,7 @@ Any code can be run interactively or jobs can be sent using [SLURM](https://wiki
 
 ## Obtaining PFNanoAOD
 * If your input files are Delphes files, then it can be converted to PFNanoAOD using the [converter to PFNanoAOD](Conversion-to-PFNanoAOD)
-* If your inout files are CMSSW mini AOD, then you can produce PFNanoAOD using the [PFNanoAOD production code](PFNanoAOD-production-from-CMSSW-MiniAOD)
+* If your input files are CMSSW mini AOD, then you can produce PFNanoAOD using the [PFNanoAOD production code](PFNanoAOD-production-from-CMSSW-MiniAOD)
 
 ## Addition of minimal information before pre-selection
 Some minimal information is first added to the PFNanoAOD before pre-selection.   
