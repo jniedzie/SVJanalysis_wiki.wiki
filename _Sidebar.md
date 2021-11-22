@@ -1,6 +1,6 @@
 * [Home](https://github.com/jniedzie/SVJanalysis_wiki/wiki)
-* [Framework workflow](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Framework-workflow)
+* [Framework workflow](Framework-workflow)
 * [Creating SVJ virtual environment](Creating-SVJ-virtual-environment)
-* [Making pre-selection](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Making-pre-selection)
+* [Making pre-selection](Making-pre-selection)
 * [Producing branches](Producing-branches)
 * [Producing histograms](Producing-histograms)
