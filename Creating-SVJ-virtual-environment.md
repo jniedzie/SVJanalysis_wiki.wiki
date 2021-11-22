@@ -35,6 +35,9 @@ pip install mplhep
 echo -e "\n=== Installing seaborn ==="
 conda install -c anaconda seaborn
 
+# For job submission
+conda install dask-jobqueue -c conda-forge
+
 # For the ML framework
 echo -e "\n=== Installing scikit-learn ==="
 conda install -c anaconda scikit-learn
