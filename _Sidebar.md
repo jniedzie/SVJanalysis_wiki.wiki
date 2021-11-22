@@ -1,6 +1,18 @@
-* [Home](https://github.com/jniedzie/SVJanalysis_wiki/wiki)
+[Home](https://github.com/jniedzie/SVJanalysis_wiki/wiki)
+
+### Introduction to the framework
 * [Framework workflow](Framework-workflow)
 * [Creating SVJ virtual environment](Creating-SVJ-virtual-environment)
+
+### Obtaining PFNanoAOD
+* [PFNanoAOD production from CMSSW MiniAOD](PFNanoAOD-production-from-CMSSW-MiniAOD)
+* [Conversion to PFNanoAOD](Conversion-to-PFNanoAOD)
+
+### Adding new information to PFNanoAOD
+* [Extending PFNanoAOD with minimal information](Extending-PFNanoAOD-with-minimal-information)
 * [Making pre-selection](Making-pre-selection)
 * [Producing branches](Producing-branches)
+
+### Making plots
 * [Producing histograms](Producing-histograms)
+* [Plotting tools](Plotting-tools)
