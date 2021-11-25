@@ -3,6 +3,7 @@
 ### Introduction to the framework
 * [Framework workflow](Framework-workflow)
 * [Creating SVJ virtual environment](Creating-SVJ-virtual-environment)
+* [Warnings](Warnings)
 
 ### Obtaining PFNanoAOD
 * [PFNanoAOD production from CMSSW MiniAOD](PFNanoAOD-production-from-CMSSW-MiniAOD)
