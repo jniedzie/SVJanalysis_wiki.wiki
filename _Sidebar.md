@@ -3,6 +3,7 @@
 ### Introduction to the framework
 * [Framework workflow](Framework-workflow)
 * [Creating SVJ virtual environment](Creating-SVJ-virtual-environment)
+* [Setup](Setup)
 * [Warnings](Warnings)
 
 ### Obtaining PFNanoAOD
