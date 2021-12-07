@@ -5,6 +5,7 @@
 * [Creating SVJ virtual environment](Creating-SVJ-virtual-environment)
 * [Setup](Setup)
 * [Warnings](Warnings)
+* [Reading/Writing ROOT files to Storage Element](Reading-Writing-ROOT-files-to-Storage-Element)
 * [Submitting jobs](Submitting-jobs)
 
 ### Obtaining PFNanoAOD
