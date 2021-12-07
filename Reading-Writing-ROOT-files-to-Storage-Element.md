@@ -23,4 +23,5 @@ and any file can be copied locally via:
 xrdcp root://t3se01.psi.ch:1094//store/user/<username>/<path_to_file.root> .
 ```
 
-Note: In case the destination already exists, and you want to replace the file, use `xrdcp -f`.
+### NB
+* In case the destination already exists, and you want to replace the file, use `xrdcp -f`.
