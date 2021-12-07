@@ -18,6 +18,8 @@ conda activate ${name}
 # For I/O and array manipulations
 echo -e "\n=== Installing xrootd ==="
 conda install -c conda-forge xrootd
+echo -e "\n=== Installing awkward ==="
+conda install -c conda-forge awkward=1.5.1
 echo -e "\n=== Installing coffea ==="
 conda install -c conda-forge coffea">=0.7.8"
 
