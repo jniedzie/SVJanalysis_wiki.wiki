@@ -5,6 +5,7 @@
 * [Creating SVJ virtual environment](Creating-SVJ-virtual-environment)
 * [Setup](Setup)
 * [Warnings](Warnings)
+* [Submitting jobs](Submitting-jobs)
 
 ### Obtaining PFNanoAOD
 * [PFNanoAOD production from CMSSW MiniAOD](PFNanoAOD-production-from-CMSSW-MiniAOD)
