@@ -13,6 +13,7 @@ xrdcp <file_name.root> root://t3se01.psi.ch:1094//store/user/<username>/<path>
 
 where `<path>` must be replaced by the path to a directory where the file will be copied, or by the path to a file name.
 
+<br></br>
 ### Reading files
 On any host, any file can be accessed via:
 ```
