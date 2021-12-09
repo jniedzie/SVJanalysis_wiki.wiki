@@ -25,6 +25,7 @@ The `setup.sh` script:
 
 ### PFNanoAOD production
 To produce PFNanoAOD:
+0. Go to the CMSSW_XXX/src/ and run `cmsenv` to setup the environment,
 1. Go to `submission_code/batch/`
 2. Run `mkdir -p inputFilesList` to create directory for input files lists, if it doesn't exist,
 3. Add the list of MiniAOD files for which to produce PFNanoAOD in `inputFilesList/` (write the redirector)
