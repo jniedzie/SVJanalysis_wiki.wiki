@@ -29,4 +29,4 @@ To produce PFNanoAOD:
 2. Run `mkdir -p inputFilesList` to create directory for input files lists, if it doesn't exist,
 3. Add the list of MiniAOD files for which to produce PFNanoAOD in `inputFilesList/` (write the redirector)
 4. Find the `era` and `conditions` for your MiniAODs
-5. Open `submit.sh` and add/update one of the loops written there to run over your list of files with the correct `era` and `conditions`.
+5. Open `submitJobs.sh` and add/update one of the loops written there to run over your list of files with the correct `era` and `conditions`.
