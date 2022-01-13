@@ -23,4 +23,5 @@
 * [Plotting tools](Plotting-tools)
 
 ### Producing limits
+* [Preparing ROOT files for making limits](Preparing-ROOT-files-for-making-limits)
 * [Producing limits](Producing-limits)
