@@ -20,3 +20,5 @@ See instructions [here](Preparing-ROOT-files-for-making-limits).
 ### Usage
 You need to update all paths in the `getLimits.py` script.    
 Then run as `python getLimits.py`.
+
+This script will create data cards, copy them (together with the ROOT file with histograms) to lxplus node, run combine, copy results back to your local machine, extract limits from combine logs and create brazil plots.
