@@ -22,4 +22,5 @@
 * [Producing histograms](Producing-histograms)
 * [Plotting tools](Plotting-tools)
 
-### Producing limit
+### Producing limits
+* [Producing limits](Producing-limits)
