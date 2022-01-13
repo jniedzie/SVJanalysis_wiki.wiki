@@ -1,14 +1,22 @@
 Code in directory [limitsProducer](https://github.com/eth-svj/SVJanalysis/tree/devel_florian/limitsProducer)
 
-## Prerequisites
+### Prerequisites
 To tun the limit code, you need:
 * to install CMSSW (tested with version 10_2_13):
   ```bash
   cmsrel CMSSW_10_2_13
   ```
 * you have installed HiggsAnalysis-CombinedLimit. See instructions [here](https://github.com/cms-analysis/HiggsAnalysis-CombinedLimit).
+* Do not forget to to setup `cmsenv` and compile:
+  ```
+  cd CMSSW_10_2_13/src
+  cmsenv
+  scram b -j 10
+  ```
 
+### Preparation of files
+See instructions [here](Preparing-ROOT-files-for-making-limits).
 
-## Usage
+### Usage
 You need to update all paths in the `getLimits.py` script.    
 Then run as `python getLimits.py`.
