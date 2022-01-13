@@ -33,7 +33,7 @@ ROOTDirectory	SVJ2_Run2
 
 This file can be created by hand, or produced automatically with the instructions below.
 
-* Set some threshold to mark jet as semi-visible in the config file:
+* Set some threshold to mark jet as semi-visible in the config file, e.g.:
   ```python
   svj_jet_cut = 0.04
   ```
