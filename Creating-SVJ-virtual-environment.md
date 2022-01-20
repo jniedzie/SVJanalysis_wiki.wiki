@@ -55,6 +55,10 @@ pip install energyflow
 # Also install ROOT for plotting
 echo -e "\n=== Installing ROOT ==="
 conda install -c conda-forge root
+
+# Install ssh-access library paramiko
+conda install paramiko
+
 ```
 Important: on `lxplus` `conda` may complain a bit about non-existing or unaccessible directories - patiently create these directories and change permissions as advised by `conda`. It should work.
 
