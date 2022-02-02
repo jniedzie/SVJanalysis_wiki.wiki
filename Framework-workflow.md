@@ -8,9 +8,19 @@ The Machine Learning (ML) framework included in this repo is based on tensorflow
 To run the different workflow stages to prepare `PFNanoAODSuper` (see below) and running the ML framework, we recommend creating a Python virtual environment. Instructions can be found at [Creating-SVJ-virtual-environment](Creating-SVJ-virtual-environment).    
 
 ## Preparation of analysis files
-This framework produces/converts, reads and analyses ROOT NTuples in the PFNanoAOD_106X_v02 format.   
-Some minimal new information are added to PFNanoAOD (cross-section, transverse mass, substructure variables, ...) before pre-selection.   
-PFNanoAOD are then skimmed and many new branches are added to produce analysis files dubbed `PFNanoAODSuper`.    
+This framework produces/converts, makes pre-selection, adds new variables to ROOT NTuples in the PFNanoAOD_106X_v02 format.   
+
+Once you have PFNanoAOD files, there are two entry points:
+* pre-selection: to select events and objects
+* adding new branches: to add new information, e.g. jet substructure
+
+At these entry points, the following new information must be added to the files:
+* cross-section
+* initial cut flow table
+
+See the usage of the different scripts (link to the dedicated pages below and in the sidebar).
+
+By a succession of pre-selection and branch production, the user produces his/her NTuples for analysis.
 
 ## Analysis
 `PFNanoAOD` files can be then be read to:
@@ -19,26 +29,24 @@ PFNanoAOD are then skimmed and many new branches are added to produce analysis f
 * train models defined in the ML framework.    
 
 ## Batch submission
-Any code can be run interactively or jobs can be sent using [SLURM](https://wiki.chipp.ch/twiki/bin/view/CmsTier3/SlurmUsage) from the PSI T3 `t3ui02.psi.ch` or [HTCondor](https://batchdocs.web.cern.ch/local/index.html) from `lxplus`. In any directory, you will find:
-* `run*.sh` which is an example command line to run the code interactively
-* `batch/` directory with all information for submitting jobs (more information at ???)
+Any code can be run interactively or jobs can be sent using [SLURM](https://wiki.chipp.ch/twiki/bin/view/CmsTier3/SlurmUsage) from the PSI T3 `t3ui02.psi.ch` or [HTCondor](https://batchdocs.web.cern.ch/local/index.html) from `lxplus`.
 
+In any directory, you will find a `run*.sh` which is an example to run the code interactively. It can be used to process dataset with one file, rather than sending jobs.
 
+Job can be submitted using the [job submitter](Submitting-jobs) (more info in the link).
+
+<br></br>
 # Workflow
 
 ## Obtaining PFNanoAOD
 * If your input files are Delphes files, then it can be converted to PFNanoAOD using the [converter to PFNanoAOD](Conversion-to-PFNanoAOD)
 * If your input files are CMSSW MiniAOD, then you can produce PFNanoAOD using the [PFNanoAOD production code](PFNanoAOD-production-from-CMSSW-MiniAOD)
 
-## Addition of minimal information before pre-selection
-Some minimal information is first added to the PFNanoAOD before pre-selection.   
-This currently done by a [PFNanoAODExtensionProducer](Extending-PFNanoAOD-with-minimal-information) but will be soon superseded by a generalisation of [branchesProducer](Producing-branches).
-
 ## Pre-selection
-Pre-selection is done in [preSelection](Making-pre-selection).
+Event and object pre-selection is done in [preSelection](Making-pre-selection).
 
-## Addition of new variables
-New variables, such as `ptD`, `EFPs`, `MT` are added as new branches to the `Events` tree by the [branchesProducer](Producing-branches).
+## Adding new variables
+New variables, such as `ptD`, `EFPs`, `MT` , can be added to the ROOT file using the [branchesProducer](Producing-branches).
 
 ## Making plots
 ### Histogram production
