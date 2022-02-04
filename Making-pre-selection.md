@@ -14,7 +14,6 @@ The cut flow information can be easily updated using high-level syntax:
 update_cut_flow(accumulator, "2GoodAk4Jets", events)
 ```
 
-
 ### Usage
 ```
 usage: makePreSelection.py [-h] -i INPUT_FILE_NAME -o OUTPUT_FILE_NAME [-c CHUNK_SIZE]
@@ -41,4 +40,7 @@ optional arguments:
 ### Output
 The output skimmed ROOT files have the same trees as the input ROOT files with the following updates:
 * `Events`: contains now only events passing event-level cuts and objects passing object-level cuts
-* `Cutflow`: number of events (sum of generator weights) after each cut are added to the tree
+* `CutFlow`: number of events (sum of generator weights) after each cut are added to the tree
+* `MetaData`: TTree with the following branches
+  * `GenCrossSection`: cross-section in pb (before any selection)
+  * `OriginalFormat`: a code to know the original format of the file if need be (not used in the FW at the moment)
