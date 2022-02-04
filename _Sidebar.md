@@ -18,6 +18,9 @@
 * [Producing branches](Producing-branches)
 * [Merging NTuples](Merging-NTuples)
 
+### [ML Framework](https://github.com/jniedzie/SVJanalysis_wiki/wiki/ML-framework)
+
+
 ### Making plots
 * [Producing histograms](Producing-histograms)
 * [Plotting tools](Plotting-tools)
