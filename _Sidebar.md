@@ -19,7 +19,7 @@
 * [Merging NTuples](Merging-NTuples)
 
 ### [ML Framework](https://github.com/jniedzie/SVJanalysis_wiki/wiki/ML-framework)
-
+* [Input data structure](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Input-data-structure)
 
 ### Making plots
 * [Producing histograms](Producing-histograms)
