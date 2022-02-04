@@ -20,6 +20,7 @@
 
 ### [ML Framework](https://github.com/jniedzie/SVJanalysis_wiki/wiki/ML-framework)
 * [Input data structure](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Input-data-structure)
+* [Preparing config file](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Preparing-config-file)
 
 ### Making plots
 * [Producing histograms](Producing-histograms)
