@@ -11,13 +11,12 @@ events.filter(events.nJet >= 2, inplace=True)
 
 The cut flow information can be easily updated using high-level syntax:
 ```python
-update_cut_flow(accumulator, "2GoodAk4Jets", events)
+update_cut_flow(cut_flow, "2GoodAk4Jets", events)
 ```
 
 ### Usage
 ```
-usage: makePreSelection.py [-h] -i INPUT_FILE_NAME -o OUTPUT_FILE_NAME [-c CHUNK_SIZE]
-                           [-m MAX_CHUNKS] [-n N_WORKERS] -p PROCESS_MODULE_NAME [-debug]
+usage: makePreSelection.py [-h] -i INPUT_FILE_NAME -o OUTPUT_FILE_NAME -p PROCESS_MODULE_NAME [-xsec GEN_CROSS_SECTION] [-rcf] [-t TEST] [-kw KWARGS] [-bd BRANCHES_TO_DROP]
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -25,16 +24,17 @@ optional arguments:
                         Input ROOT file name
   -o OUTPUT_FILE_NAME, --output_file_name OUTPUT_FILE_NAME
                         Output ROOT file name
-  -c CHUNK_SIZE, --chunk_size CHUNK_SIZE
-                        Size of the data chunks (default=100000)
-  -m MAX_CHUNKS, --max_chunks MAX_CHUNKS
-                        Maximum number of chunks to process, no flag means no maximum
-  -n N_WORKERS, --n_workers N_WORKERS
-                        Number of worker nodes (default=4)
   -p PROCESS_MODULE_NAME, --process_module_name PROCESS_MODULE_NAME
-                        Script with a process function defining the coffea process (without
-                        .py)
-  -debug, --debug       Debug mode
+                        Script with a process function (without .py)
+  -xsec GEN_CROSS_SECTION, --gen_cross_section GEN_CROSS_SECTION
+                        Sample cross section before pre-selection
+  -rcf, --reset_cut_flow
+                        Make cut flow table with Initial and Final, both set equal
+  -t TEST, --test TEST  Test on N events
+  -kw KWARGS, --kwargs KWARGS
+                        Optional keyword arguments to be passed to the processor
+  -bd BRANCHES_TO_DROP, --branches_to_drop BRANCHES_TO_DROP
+                        Optional list of branches to ignore/not store
 ```
 
 ### Output
