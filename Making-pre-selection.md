@@ -27,7 +27,7 @@ optional arguments:
   -p PROCESS_MODULE_NAME, --process_module_name PROCESS_MODULE_NAME
                         Script with a process function (without .py)
   -xsec GEN_CROSS_SECTION, --gen_cross_section GEN_CROSS_SECTION
-                        Sample cross section before pre-selection
+                        Sample cross section (in pb) before pre-selection
   -rcf, --reset_cut_flow
                         Make cut flow table with Initial and Final, both set equal
   -t TEST, --test TEST  Test on N events
@@ -40,7 +40,7 @@ optional arguments:
 ### Output
 The output skimmed ROOT files have the same trees as the input ROOT files with the following updates:
 * `Events`: contains now only events passing event-level cuts and objects passing object-level cuts
-* `CutFlow`: number of events (sum of generator weights) after each cut are added to the tree
+* `CutFlow`: number of events (sum of generator weights) after each cut are added to the tree. If the tree does not already exist, number of events in the input file before cuts is used as initial number of events.
 * `MetaData`: TTree with the following branches
-  * `GenCrossSection`: cross-section in pb (before any selection)
+  * `GenCrossSection`: cross-section in pb (before any selection), if the `-xsec` flag is provided.
   * `OriginalFormat`: a code to know the original format of the file if need be (not used in the FW at the moment)
