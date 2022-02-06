@@ -7,11 +7,15 @@ The two files can be merged using the [tool](Merging-NTuples) to merge NTuples.
 The branches to produce must be defined in a script having a function called `process`. The `-p` flag should point to this script (without the .py extension).
 An example can be found [here](https://github.com/eth-svj/SVJanalysis/blob/main/branchesProducer/tChannelBranches.py).
 
+`CutFlow` TTree will be automatically initialized if it does not exist in the input ROOT file.   
+`GenCrossSection` branch will be added to `Metadata` TTree (which will be created if not existing) if the `-xsec` flag is provided.
+
 ### Usage
 Latest usage: `python produceBranches.py -h`
 ```
-usage: produceBranches.py [-h] -i INPUT_FILE_NAME -o OUTPUT_FILE_NAME [-c CHUNK_SIZE] [-m MAX_CHUNKS] [-n N_WORKERS] [--skip_bad_files]
-                          [-e {iterative,futures,dask/condor,dask/slurm}] [-voms VOMS] -p PROCESS_MODULE_NAME [-debug]
+sage: produceBranches.py [-h] -i INPUT_FILE_NAME -o OUTPUT_FILE_NAME [-c CHUNK_SIZE] [-m MAX_CHUNKS]
+                          [-n N_WORKERS] [--skip_bad_files] [-e {iterative,futures,dask/condor,dask/slurm}]
+                          [-voms VOMS] -p PROCESS_MODULE_NAME [-xsec GEN_CROSS_SECTION] [-r] [-debug]
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -32,5 +36,7 @@ optional arguments:
                         Path to voms proxy, accessible to worker nodes
   -p PROCESS_MODULE_NAME, --process_module_name PROCESS_MODULE_NAME
                         Script with a process function defining the coffea process (without .py)
-  -debug, --debug       Debug mode
+  -xsec GEN_CROSS_SECTION, --gen_cross_section GEN_CROSS_SECTION
+                        Sample cross section (in pb) before pre-selection
+  -r, --raw_events      Use raw events instead of gen weights in cut flow table
 ```
