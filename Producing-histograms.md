@@ -120,9 +120,9 @@ or
 -b <file_name>.txt
 ```
 where:
-* <var1>, <var2>, <var3>, <var4> are branch names (without tree name)
-* <regex1>, <regex2> are regexes
-* <file_name>.txt is a text file with on each line, two branch names separated by a comma. Lines starting by `#` are ignored.
+* `<var1>`, `<var2>`, `<var3>`, `<var4>` are branch names (without tree name)
+* `<regex1>`, `<regex2>` are regexes
+* `<file_name>.txt` is a text file with on each line, two branch names separated by a comma. Lines starting by `#` are ignored.
 
 There can be more than as many branch names and regexes as needed (not only 4 and 2).
 
