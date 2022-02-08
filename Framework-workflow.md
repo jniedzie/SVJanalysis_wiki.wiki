@@ -1,6 +1,9 @@
 # Overview
 
 ## Programming language, packages and environments
+To install the framework, follow instructions at [Installation](Installation).    
+If you haven't setup your git account, first follow instructions at [Setup your git account](Setup-your-git-account).
+
 The repository is based on Python 3. It was developed using Python 3.8.    
 Most of the analysis stages are performed using `awkward-array` (aka `ak`), and packages based on `ak`, such as `uproot` and `coffea`.     
 The Machine Learning (ML) framework included in this repo is based on tensorflow.
