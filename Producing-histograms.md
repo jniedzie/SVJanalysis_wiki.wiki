@@ -71,7 +71,7 @@ The `--branches` flag requires further explanations.
 ##### 1D histograms
 For 1D histograms the syntax is the following:
 ```
--b std:<regex1>,<regex2>;per_idx_collection:<collection1_name>=<n1>,<collection2_name>=<n2>;per_idx_branch:<branch1_name>=<n3>,<branch2_name>=<n2>
+-b 'std:<regex1>,<regex2>;per_idx_collection:<collection1_name>=<n1>,<collection2_name>=<n2>;per_idx_branch:<branch1_name>=<n3>,<branch2_name>=<n2>'
 ```
 Where:
 * `<regex1>`, `<regex2>` are regexes to point to several branches, e.g. `^(Fat)?Jet_*`
@@ -100,7 +100,7 @@ If a file has the following branches in the events tree:
 ```
 Then the following flag
 ```
--b std:^(Fat)?Jet_*;per_idx_collection:Jet=2,FatJet=2;per_idx_branch:<branch1_name>=<n3>,<branch2_name>=<n2>
+-b 'std:^(Fat)?Jet_*;per_idx_collection:Jet=2,FatJet=2;per_idx_branch:<branch1_name>=<n3>,<branch2_name>=<n2>'
 ```
 will make histograms of `Jet_pt`, `Jet_eta`, `Jet_phi`, `Jet_mass`, `Jet_ptD`, `FatJet_pt`, `FatJet_eta`, `FatJet_phi`, `FatJet_mass`, `FatJet_ptD`, but also will make histogram of these variables for leading and sub-leading `Jet` and `FatJet`.
 
@@ -109,11 +109,11 @@ You can find an example in `runMake1DHistograms.sh`.
 ##### 2D histograms
 For 2D histograms the syntax is the following:
 ```
--b <var1>,<var2>;<var3>,<var4>
+-b '<var1>,<var2>;<var3>,<var4>'
 ```
 or
 ```
--b rectangular:<regex1>,<regex2>
+-b 'rectangular:<regex1>,<regex2>'
 ```
 or
 ```
@@ -128,12 +128,12 @@ There can be more than as many branch names and regexes as needed (not only 4 an
 
 Example:
 ```
--b rectangular:FatJet_(pt|ptD|mass)
+-b 'rectangular:FatJet_(pt|ptD|mass)'
 ```
 will make histograms of `FatJet_pt` vs `FatJet_ptD`, `FatJet_pt` vs `FatJet_mass` and `FatJet_ptD` vs `FatJet_mass`.
 
 ```
--b FatJet0_pt,FatJet1_pt
+-b 'FatJet0_pt,FatJet1_pt'
 ```
 will make histograms of leading `FatJet_pt` vs subleading `FatJet_pt`. The events should have at least 2 FatJet. If not you can filter on the fly by having
 ```
