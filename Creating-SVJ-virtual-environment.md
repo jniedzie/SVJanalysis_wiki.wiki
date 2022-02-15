@@ -56,6 +56,10 @@ pip install energyflow
 echo -e "\n=== Installing ROOT ==="
 conda install -c conda-forge root
 
+# For easier calculations with vectors
+echo -e "\n=== Installing energyflow ==="
+pip install vector 
+
 # Install ssh-access library paramiko
 conda install paramiko
 
