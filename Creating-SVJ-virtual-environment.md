@@ -57,7 +57,7 @@ echo -e "\n=== Installing ROOT ==="
 conda install -c conda-forge root
 
 # For easier calculations with vectors
-echo -e "\n=== Installing energyflow ==="
+echo -e "\n=== Installing vector ==="
 pip install vector 
 
 # Install ssh-access library paramiko
