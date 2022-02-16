@@ -1,4 +1,5 @@
-This page explains how to create a virtual environment to run the framework stages from `PFNanoAOD` conversion till `PFNanoAODSuper` production, before use with the ML framework.
+This page explains how to create a virtual environment to run the framework, including using the Machine Learning Framework.    
+**Important note:** You can skip this part and source Florian's virtual env. See instructions at the bottom of the [Setup](Setup) page.
 
 ### Install `conda`
 We recommend creating a virtual environment with Coffea run Coffea-based code in this repository. `conda` is already installed on `lxplus` machines, but this is not the case at `t3ui01.psi.ch`         
