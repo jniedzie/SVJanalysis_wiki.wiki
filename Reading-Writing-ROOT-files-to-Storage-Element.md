@@ -1,3 +1,9 @@
+## Grid certificate
+Do not forget to activate your gird certificate with:
+```
+voms-proxy-init --rfc --voms cms -valid 192:00
+```
+
 ## T3 PSI Storage Element
 ### Writing files
 On the PSI T3 hosts (e.g. `t3ui02`), ROOT files MUST be written to the T3 Storage Element via:
