@@ -3,7 +3,8 @@ This page explains how to create a virtual environment to run the framework, inc
 
 ### Install `conda`
 We recommend creating a virtual environment with Coffea run Coffea-based code in this repository. `conda` is already installed on `lxplus` machines, but this is not the case at `t3ui01.psi.ch`         
-If you need to install `conda`, go to https://conda.io/projects/conda/en/latest/user-guide/install/linux.html#installing-on-linux and follow instructions there. At PSI T3, because your home has limited storage, you can install `conda` in `/work/<username>/anaconda3`.
+If you need to install `conda`, go to https://conda.io/projects/conda/en/latest/user-guide/install/linux.html#installing-on-linux and follow instructions there.     
+At PSI T3, because your home has limited storage, you should install `conda` in `/work/<username>/anaconda3`.
 
 ### Create virtual environment
 You can run the following commands or write them to `makeSVJEnv.sh` and `source makeSVJEnv.sh`.
@@ -66,6 +67,11 @@ conda install paramiko
 
 ```
 Important: on `lxplus` `conda` may complain a bit about non-existing or unaccessible directories - patiently create these directories and change permissions as advised by `conda`. It should work.
+
+### Tips on lxplus
+You can install the virtual env in your `eos` home directory, which has more space than your lxplus home.    
+It may be that installing the virtual env takes forever on lxplus. If so, install your virtual env on the PSI T3, pack it, move it to lxplus with `scp` and unpack it in your eos/lxplus home. Instructions on how to pack/unpack the venv can be found [here](https://www.anaconda.com/blog/moving-conda-environments).
+
 
 ### Use virtual environment
 Activate your virtual environment:
