@@ -102,7 +102,7 @@ Then the following flag
 ```
 -b 'std:^(Fat)?Jet_*;per_idx_collection:Jet=2,FatJet=2'
 ```
-will make histograms of `Jet_pt`, `Jet_eta`, `Jet_phi`, `Jet_mass`, `Jet_ptD`, `FatJet_pt`, `FatJet_eta`, `FatJet_phi`, `FatJet_mass`, `FatJet_ptD`, but also will make histogram of these variables for leading and sub-leading `Jet` and `FatJet`.
+will make histograms of `Jet_pt`, `Jet_eta`, `Jet_phi`, `Jet_mass`, `Jet_ptD`, `FatJet_pt`, `FatJet_eta`, `FatJet_phi`, `FatJet_mass`, `FatJet_ptD`, but also will make histogram of these variables for leading and sub-leading `Jet` and `FatJet`. Therefore it will produce 30 histograms!
 
 You can find an example in `runMake1DHistograms.sh`.
 
