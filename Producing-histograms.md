@@ -13,7 +13,7 @@ The input ROOT files from which to make histograms must have 3 trees:
 
 ### Other files
 Beside the input ROOT files, several files are needed for making histograms:
-* a binning file (example in [binning.json.json](https://github.com/eth-svj/SVJanalysis/blob/main/histogramsProducer/1DHistograms/binning.json.json)) which defines the binning of the different variables
+* a binning file (example in [binning.json](https://github.com/eth-svj/SVJanalysis/blob/main/histogramsProducer/1DHistograms/binning.json)) which defines the binning of the different variables
 * a branch filters file (example in [branchFilters.json](https://github.com/eth-svj/SVJanalysis/blob/main/histogramsProducer/1DHistograms/branchFilters.json)) which defines event filters for particular branches   
   e.g. MT01FatJet cannot be computed for events with less than 2 FatJets, so the value of MT for event with less than 2 FatJets is a dummy value that should not appear in the histogram. Hence the filter.
 * a filters file (example in [filters.json](https://github.com/eth-svj/SVJanalysis/blob/main/histogramsProducer/1DHistograms/filters.json)) which defines on-the-fly cuts at event- or object-level to quickly check some cuts.
