@@ -68,6 +68,11 @@ conda install paramiko
 # Install DataFrame Image package
 pip install dataframe_image
 
+# Install CUDA (needed for training on GPUs)
+conda install cudatoolkit
+conda install cudnn
+
+
 ```
 Important: on `lxplus` `conda` may complain a bit about non-existing or unaccessible directories - patiently create these directories and change permissions as advised by `conda`. It should work.
 
