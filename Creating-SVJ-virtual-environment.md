@@ -60,7 +60,7 @@ conda install -c conda-forge root
 
 # For easier calculations with vectors
 echo -e "\n=== Installing vector ==="
-pip install vector 
+conda install -c conda-forge vector 
 
 # Install ssh-access library paramiko
 conda install paramiko
