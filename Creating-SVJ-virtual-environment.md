@@ -68,9 +68,10 @@ conda install paramiko
 # Install DataFrame Image package
 pip install dataframe_image
 
-# Install CUDA (needed for training on GPUs)
+# Install CUDA and TF-GPU (needed for training on GPUs)
 conda install cudatoolkit
 conda install cudnn
+conda install tensorflow-gpu
 
 
 ```
