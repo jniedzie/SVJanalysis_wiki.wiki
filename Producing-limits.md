@@ -2,6 +2,7 @@ Code in directory [limitsProducer](https://github.com/eth-svj/SVJanalysis/tree/d
 
 ### Prerequisites
 To tun the limit code, you need:
+* if you are on the PSI T3, to follow instructions at [CMSSW at PSI T3](CMSSW-at-PSI-T3)
 * to install CMSSW (tested with version 10_2_13):
   ```bash
   cmsrel CMSSW_10_2_13
