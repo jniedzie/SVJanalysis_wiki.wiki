@@ -5,6 +5,7 @@
 * [Setup your git account](Setup-your-git-account)
 * [Installation](Installation)
 * [Creating SVJ virtual environment](Creating-SVJ-virtual-environment)
+* [CMSSW at PSI T3](CMSSW-at-PSI-T3)
 * [Setup](Setup)
 * [Warnings](Warnings)
 * [Reading/Writing ROOT files to Storage Element](Reading-Writing-ROOT-files-to-Storage-Element)
