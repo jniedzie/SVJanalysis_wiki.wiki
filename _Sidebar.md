@@ -31,3 +31,6 @@
 ### Producing limits
 * [Preparing ROOT files for making limits](Preparing-ROOT-files-for-making-limits)
 * [Producing limits](Producing-limits)
+
+### ABCD Method
+* [The ABCD Method Code](The-ABCD-Method-Code)
