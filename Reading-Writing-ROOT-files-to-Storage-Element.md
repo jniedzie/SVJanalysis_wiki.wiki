@@ -4,6 +4,7 @@ Do not forget to activate your gird certificate with:
 voms-proxy-init --rfc --voms cms -valid 192:00
 ```
 
+<br></br>
 ## T3 PSI Storage Element
 ### Writing files
 On the PSI T3 hosts (e.g. `t3ui02`), ROOT files MUST be written to the T3 Storage Element via:
@@ -31,5 +32,26 @@ and any file can be copied locally via:
 xrdcp root://t3se01.psi.ch:1094//store/user/<username>/<path_to_file.root> .
 ```
 
-### NB
-* In case the destination already exists, and you want to replace the file, use `xrdcp -f`.
+<br></br>
+## T2_CH_CSCS Storage Element
+### Writing/Reading files
+With `XRootD`:
+```
+xrdcp <file_name.root> root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/<username>/<path>
+xrdcp root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/<username>/<path_to_file_name.root> .
+```
+
+With `GFAL`:
+```
+gfal-copy <file_name.root> srm://storage01.lcg.cscs.ch:8443/srm/managerv2?SFN=/pnfs/lcg.cscs.ch/cms/trivcat/store/user/<username>/<path>
+gfal-copy root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/<username>/<path_to_file_name.root> .
+```
+
+<br></br>
+## Some tips
+* In case the destination already exists, and you want to replace the file, use `xrdcp -f` or `gfal-copy -f`
+* You can check if a file exists using
+  ```
+  xdrfs root://t3se01.psi.ch:1094/ ls /store/user/<username>/<path_to_file.root>
+  xdrfs root://storage01.lcg.cscs.ch:1096/ ls /store/user/<username>/<path_to_file.root>
+  ```
