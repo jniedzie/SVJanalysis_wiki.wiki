@@ -53,5 +53,5 @@ gfal-copy root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/
 * You can check if a file exists using
   ```
   xdrfs root://t3se01.psi.ch:1094/ ls /store/user/<username>/<path_to_file.root>
-  xdrfs root://storage01.lcg.cscs.ch:1096/ ls /store/user/<username>/<path_to_file.root>
+  xdrfs root://storage01.lcg.cscs.ch:1096/ ls /pnfs/lcg.cscs.ch/cms/trivcat/store/user/<username>/<path_to_file.root>
   ```
