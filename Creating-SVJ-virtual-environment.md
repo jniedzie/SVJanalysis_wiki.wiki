@@ -76,7 +76,7 @@ conda install tensorflow-gpu
 # Install PyTorch
 echo -e "\n=== Installing PyTorch ==="
 # Need to use this specific command line because GPU node at T3 have CUDA 10.0
-pip install torch==1.4.0 torchvision==0.5.0 -f https://download.pytorch.org/whl/cu100/torch_stable.html
+pip install torch==1.4.0 -f https://download.pytorch.org/whl/cu100/torch_stable.html
 
 ```
 Important: on `lxplus` `conda` may complain a bit about non-existing or unaccessible directories - patiently create these directories and change permissions as advised by `conda`. It should work.
