@@ -11,7 +11,8 @@ Allowed merging strategies (`-m`/`--mergingAlgo` flag) are:
 Latest usage using `python mergeNTuples.py -h`.
 
 ```
-usage: mergeNTuples.py [-h] -i INPUTFILES -t TREES -m MERGINGALGO -o OUTPUTFILE [-debug]
+usage: mergeNTuples.py [-h] -i INPUTFILES -t TREES -m {branches,events,sum,firstFound} -o OUTPUTFILE [-bd BRANCHES_TO_DROP]
+                       [-bdf FILES_FOR_WHICH_TO_DROP_BRANCHES]
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -19,11 +20,16 @@ optional arguments:
                         Input ROOT file used to make new branches
   -t TREES, --trees TREES
                         Trees to merge
-  -m MERGINGALGO, --mergingAlgo MERGINGALGO
-                        Merging algorithm. Choices=['branches', 'events', 'sum','firstFound']
+  -m {branches,events,sum,firstFound}, --mergingAlgo {branches,events,sum,firstFound}
+                        Merging algorithm. Choices=branches, events, sum, firstFound.
   -o OUTPUTFILE, --outputfile OUTPUTFILE
                         Output ROOT file name
-  -debug, --debug       Debug mode
+  -bd BRANCHES_TO_DROP, --branches_to_drop BRANCHES_TO_DROP
+                        Optional comma-separated list or python list of regexes matching branches to ignore/not store. Example: -bd
+                        '^n(Electron|Muon)_.*,^L1_.*' or -bd ["^n(Electron|Muon)_.*", "^L1_.*"]
+  -bdf FILES_FOR_WHICH_TO_DROP_BRANCHES, --files_for_which_to_drop_branches FILES_FOR_WHICH_TO_DROP_BRANCHES
+                        Optional comma-separated list of integers pointing to the files for which to drop the branches. By default, branches are
+                        dropped from all files.
 ```
 
 ### Example
