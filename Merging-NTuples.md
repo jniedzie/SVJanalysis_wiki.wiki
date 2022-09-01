@@ -25,11 +25,13 @@ optional arguments:
   -o OUTPUTFILE, --outputfile OUTPUTFILE
                         Output ROOT file name
   -bd BRANCHES_TO_DROP, --branches_to_drop BRANCHES_TO_DROP
-                        Optional comma-separated list or python list of regexes matching branches to ignore/not store. Example: -bd
-                        '^n(Electron|Muon)_.*,^L1_.*' or -bd ["^n(Electron|Muon)_.*", "^L1_.*"]
+                        Optional comma-separated list or python list of regexes matching
+                        branches to ignore/not store.
+                        Example: -bd '^n(Electron|Muon)_.*,^L1_.*' or -bd ["^n(Electron|Muon)_.*", "^L1_.*"]
   -bdf FILES_FOR_WHICH_TO_DROP_BRANCHES, --files_for_which_to_drop_branches FILES_FOR_WHICH_TO_DROP_BRANCHES
-                        Optional comma-separated list of integers pointing to the files for which to drop the branches. By default, branches are
-                        dropped from all files.
+                        Optional comma-separated list of integers pointing to the files
+                        for which to drop the branches. By default, branches are dropped
+                        from all files.
 ```
 
 ### Example
