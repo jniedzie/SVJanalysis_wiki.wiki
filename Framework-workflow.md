@@ -6,7 +6,7 @@ If you haven't setup your git account, first follow instructions at [Setup your 
 
 The repository is based on Python 3. It was developed using Python 3.8.    
 Most of the analysis stages are performed using `awkward-array` (aka `ak`), and packages based on `ak`, such as `uproot` and `coffea`.     
-The Machine Learning (ML) framework included in this repo is based on tensorflow.
+The Machine Learning (ML) framework included in this repo is based on tensorflow ans PyTorch.
 
 To run the different workflow stages to prepare `PFNanoAODSuper` (see below) and running the ML framework, we recommend creating a Python virtual environment. Instructions can be found at [Creating-SVJ-virtual-environment](Creating-SVJ-virtual-environment).    
 
@@ -56,4 +56,4 @@ New variables, such as `ptD`, `EFPs`, `MT` , can be added to the ROOT file using
 1D and 2D histograms can be produced using the [1D and 2D histogram producers](Producing-histograms).
 
 ### Drawing plots
-Stacked plots can be made following instructions in [Plotting tools](Plotting-tools).
+Plots can be made following instructions in [Plotting tools](Plotting-tools).
