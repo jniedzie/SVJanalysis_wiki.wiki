@@ -11,8 +11,8 @@ Allowed merging strategies (`-m`/`--mergingAlgo` flag) are:
 Latest usage using `python mergeNTuples.py -h`.
 
 ```
-usage: mergeNTuples.py [-h] -i INPUTFILES -t TREES -m {branches,events,sum,firstFound} -o OUTPUTFILE [-bd BRANCHES_TO_DROP]
-                       [-bdf FILES_FOR_WHICH_TO_DROP_BRANCHES]
+usage: mergeNTuples.py [-h] -i INPUTFILES -t TREES -m {branches,events,sum,firstFound}
+                       -o OUTPUTFILE [-bd BRANCHES_TO_DROP] [-bdf FILES_FOR_WHICH_TO_DROP_BRANCHES]
 
 optional arguments:
   -h, --help            show this help message and exit
