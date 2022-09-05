@@ -81,6 +81,8 @@ pip install torch==1.4.0 -f https://download.pytorch.org/whl/cu100/torch_stable.
 ```
 Important: on `lxplus` `conda` may complain a bit about non-existing or unaccessible directories - patiently create these directories and change permissions as advised by `conda`. It should work.
 
+Important (if installing on your machine): if you have a local `ROOT` installation, there could be a clash with the `conda` environment. To avoid this, make sure you haven't sourced `thisroot.sh` from the local `ROOT` installation when creating the env (i.e., check your .bashrc or equivalent)
+
 ### Tips on lxplus
 You can install the virtual env in your `eos` home directory, which has more space than your lxplus home.    
 It may be that installing the virtual env takes forever on lxplus. If so, install your virtual env on the PSI T3, pack it, move it to lxplus with `scp` and unpack it in your eos/lxplus home. Instructions on how to pack/unpack the venv can be found [here](https://www.anaconda.com/blog/moving-conda-environments).
