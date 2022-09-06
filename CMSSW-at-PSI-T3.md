@@ -5,6 +5,6 @@ export CMSSW_GIT_REFERENCE=/cvmfs/cms.cern.ch/cmssw.git.daily
 ```
 This is needed for `cmsrel` and `scram` to be defined. If you work from another host or want to check this worked well, check:
 ```
-which cmsrel
 which scram
 ```
+NB: installation of a CMSSW release cannot happen on the storage element i.e., `/pnfs/psi.ch/cms/trivcat/store/user/${USER}`, user your home area instead
