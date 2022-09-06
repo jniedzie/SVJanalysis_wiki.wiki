@@ -15,7 +15,7 @@ The `setup.sh` script:
 * compiles the source code
 
 ### PFNanoAOD production
-Use the jobSubmitter (example [here](XXX)) to run the production. Before, you will have to:
+Use the jobSubmitter (example [here](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Submitting-jobs)) to run the production. Before, you will have to:
 
 1. Make the list of MiniAOD files to process ([example](XXX))
 2. Find the `era` and `conditions` for your MiniAODs (check [here](https://gitlab.cern.ch/cms-nanoAOD/nanoaod-doc/-/wikis/Releases/NanoAODv9)) and add them to the flags in the config ([example](XXX))
