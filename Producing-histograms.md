@@ -117,6 +117,14 @@ or
 ```
 or
 ```
+-b 'rectangular_no_regex:<var1>,<var2>'
+```
+or
+```
+-b 'product:<var1>,<var2>;<var3>'
+```
+or
+```
 -b <file_name>.txt
 ```
 where:
@@ -125,12 +133,25 @@ where:
 * `<file_name>.txt` is a text file with on each line, two branch names separated by a comma. Lines starting by `#` are ignored.
 
 There can be more than as many branch names and regexes as needed (not only 4 and 2).
+Several syntaxes can be used at the same time by separating them by `||`.
 
 Example:
 ```
 -b 'rectangular:FatJet_(pt|ptD|mass)'
 ```
-will make histograms of `FatJet_pt` vs `FatJet_ptD`, `FatJet_pt` vs `FatJet_mass` and `FatJet_ptD` vs `FatJet_mass`.
+will make histograms of `FatJet_pt` vs `FatJet_ptD`, `FatJet_pt` vs `FatJet_mass` and `FatJet_ptD` vs `FatJet_mass`. The similar can be achieved with:
+```
+-b 'rectangular_no_regex:FatJet_pt,FatJet_ptD,FatJet_mass'
+```
+The `rectangular_no_regex` key is especially useful for making histogram for a given jet index, e.g.:
+```
+-b 'rectangular_no_regex:FatJet0_pt,FatJet0_ptD,FatJet0_mass'
+```
+
+```
+-b 'product:FatJet_pt;FatJet_(ptD|girth|axisMinor|axisMajor)'
+```
+will make histograms of ptD, girth, axisMinor, axisMajor vs pt.
 
 ```
 -b 'FatJet0_pt,FatJet1_pt'
