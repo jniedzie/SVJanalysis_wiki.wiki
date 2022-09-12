@@ -8,7 +8,11 @@ To install the FW simply do:
 git clone git@github.com:eth-svj/SVJanalysis.git
 ```
 
-Then create a new local branch, e.g. (replace \<username\> by your username or anything you want):
+Then go into the repo:
+```
+cd SVJanalysis
+```
+and create a new local branch, e.g. (replace \<username\> by your username or anything you want):
 ```bash
 git branch devel_<username>
 git checkout devel_<username>
