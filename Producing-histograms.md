@@ -25,14 +25,14 @@ Latest usage using `python make1DHistograms.py -h`.
 usage: make1DHistograms.py [-h] -i INPUT_FILE_NAMES -o OUTPUT_FILE_NAME [-c CHUNK_SIZE] [-m MAX_CHUNKS]
                            [-n N_WORKERS] [--skip_bad_files] [-e {iterative,futures,dask/condor,dask/slurm}]
                            [-voms VOMS] [-br BRANCHES] -b BINNING [-f FILTERS] [-bf BRANCH_FILTERS]
-                           [-normalise] [-l LUMI] [-metadata_source METADATA_SOURCE]
+                           [-no_normalisation] [-l LUMI] [-metadata_source METADATA_SOURCE]
                            [-cutflow_source CUTFLOW_SOURCE]
 
 optional arguments:
   -h, --help            show this help message and exit
   -i INPUT_FILE_NAMES, --input_file_names INPUT_FILE_NAMES
-                        Input ROOT files name. Format: Comma separated list of files, filename expansion or
-                        .txt file with list of files (1 file name per line)
+                        Input ROOT files name. Format: Comma separated list of files, filename expansion
+                        or .txt file with list of files (1 file name per line)
   -o OUTPUT_FILE_NAME, --output_file_name OUTPUT_FILE_NAME
                         Output ROOT file name
   -c CHUNK_SIZE, --chunk_size CHUNK_SIZE
@@ -49,14 +49,14 @@ optional arguments:
   -br BRANCHES, --branches BRANCHES
                         Branches to histogram
   -b BINNING, --binning BINNING
-                        json file describing binning of the histograms
+                        json or python file describing binning of the histograms
   -f FILTERS, --filters FILTERS
-                        json file describing filters for collections and events
+                        json or python file describing filters for collections and events
   -bf BRANCH_FILTERS, --branch_filters BRANCH_FILTERS
                         json file describing filters for branches
-  -normalise, --normalise
-                        Normalise histograms to expected yield
-  -l LUMI, --lumi LUMI  Total luminosity for normalization of the histograms (default=59725.0 pb-1)
+  -no_normalisation, --no_normalisation
+                        Do not normalise histograms to expected yield
+  -l LUMI, --lumi LUMI  Total luminosity for normalization of the histograms (default=137190.0 pb-1)
   -metadata_source METADATA_SOURCE, --metadata_source METADATA_SOURCE
                         ROOT file name with Metadata Tree or 'self' meaning taking the first ROOT file name
   -cutflow_source CUTFLOW_SOURCE, --cutflow_source CUTFLOW_SOURCE
@@ -79,7 +79,7 @@ Where:
 * `<branch1_name>`, `<branch2_name>` are branches names, e.g. `FatJet_pt`
 * `<n1>`, `<n2>`, `<n3>`, `<n4>` are integers
 
-There can be more than 2 regexes, collection names, branch names. They have have to be separated by a comma `,`.
+There can be more than 2 regexes, collection names, branch names. They have to be separated by a comma `,`.
 
 Example:
 If a file has the following branches in the events tree:
@@ -132,26 +132,27 @@ where:
 * `<regex1>`, `<regex2>` are regexes
 * `<file_name>.txt` is a text file with on each line, two branch names separated by a comma. Lines starting by `#` are ignored.
 
-There can be more than as many branch names and regexes as needed (not only 4 and 2).
+There can be more than as many branch names and regexes as needed.
 Several syntaxes can be used at the same time by separating them by `||`.
 
 Example:
 ```
--b 'rectangular:FatJet_(pt|ptD|mass)'
+-b 'product:FatJet_(pt|ptD|mass)'
 ```
 will make histograms of `FatJet_pt` vs `FatJet_ptD`, `FatJet_pt` vs `FatJet_mass` and `FatJet_ptD` vs `FatJet_mass`. The similar can be achieved with:
 ```
--b 'rectangular_no_regex:FatJet_pt,FatJet_ptD,FatJet_mass'
+-b 'product_no_regex:FatJet_pt,FatJet_ptD,FatJet_mass'
 ```
-The `rectangular_no_regex` key is especially useful for making histogram for a given jet index, e.g.:
-```
--b 'rectangular_no_regex:FatJet0_pt,FatJet0_ptD,FatJet0_mass'
-```
+which can be more convenient than writing regexes.
 
+To make histograms of all fat jet features vs pt, do:
 ```
--b 'product:FatJet_pt;FatJet_(ptD|girth|axisMinor|axisMajor)'
+-b 'product:FatJet_pt;FatJet_.*'
 ```
-will make histograms of ptD, girth, axisMinor, axisMajor vs pt.
+To do the same for leading fat jets, do:
+```
+-b 'product_with_index_0:FatJet_pt;FatJet_.*'
+```
 
 ```
 -b 'FatJet0_pt,FatJet1_pt'
