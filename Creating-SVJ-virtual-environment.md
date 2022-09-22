@@ -73,6 +73,9 @@ conda install cudatoolkit
 conda install cudnn
 conda install tensorflow-gpu
 
+# Auxiliary package for plotting with keras
+conda install pydot
+
 # Install PyTorch
 echo -e "\n=== Installing PyTorch ==="
 # Need to use this specific command line because GPU node at T3 have CUDA 10.0
