@@ -48,7 +48,7 @@ conda install -c conda-forge keras
 echo -e "\n=== Installing braceexpand ==="
 conda install -c conda-forge braceexpand
 echo -e "\n=== Installing scikit-learn ==="
-conda install -c intel scikit-learn>=0.24
+conda install -c intel "scikit-learn>=0.24"
 
 # For EFP
 echo -e "\n=== Installing energyflow ==="
