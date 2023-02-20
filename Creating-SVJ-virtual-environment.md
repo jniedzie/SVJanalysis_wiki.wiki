@@ -53,6 +53,8 @@ conda install -c intel "scikit-learn>=0.24"
 # For EFP
 echo -e "\n=== Installing energyflow ==="
 pip install energyflow
+echo -e "\n=== Installing POT ==="
+conda install -c conda-forge "pot==0.7.0"
 
 # Also install ROOT for plotting
 echo -e "\n=== Installing ROOT ==="
