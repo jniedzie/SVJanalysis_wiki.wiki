@@ -1,5 +1,8 @@
 [Home](https://github.com/jniedzie/SVJanalysis_wiki/wiki)
 
+### Tutorials
+* [Index](Tutorials-index)
+
 ### Introduction to the framework
 * [Framework workflow](Framework-workflow)
 * [Setup your git account](Setup-your-git-account)
