@@ -2,6 +2,7 @@
 
 ### Tutorials
 * [Index](Tutorials-index)
+* [Getting familiar with the terminal and command lines](Getting-familiar-with-the-terminal-and-command-lines)
 
 ### Introduction to the framework
 * [Framework workflow](Framework-workflow)
