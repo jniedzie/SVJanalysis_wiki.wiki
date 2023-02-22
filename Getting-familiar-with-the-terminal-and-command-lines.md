@@ -1,4 +1,4 @@
-This page is a tutorial about terminal. If you've never heard about the terms `command line` or `terminal`, you are in the right place! :smiley:     
+This page is a tutorial about terminal and command lines. If you've never heard about these terms, you are in the right place! :smiley:     
 Here is an introduction to basics, with direct application to perform useful tasks as we do every day!
 
 <br></br>
