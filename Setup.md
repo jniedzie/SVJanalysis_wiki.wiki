@@ -12,6 +12,6 @@ __set_conda svj
 ```
 with
 ```bash
-__set_conda /work/fleble/anaconda3/envs/svj
+__set_conda /work/fleble/anaconda3/envs/svj13
 ```
 in `setup.sh`.
