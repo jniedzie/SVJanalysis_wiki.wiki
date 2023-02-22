@@ -46,7 +46,7 @@ and let's go inside this directory:
 ```bash
 cd tutorials
 ```
-**Tip: You do not have to write down tutorials entirely! Start typing `cd T` and then hit Tab. The line will automatically be autocompleted to give `cd tutorials`! Autocompletion also works with command names, try `mkdi`, hit Tab once, nothing will happen, hit Tab once again to check it out.**
+**Tip: You do not have to write down tutorials entirely! Start typing `cd t` and then hit Tab. The line will automatically be autocompleted to give `cd tutorials`! Autocompletion also works with command names, try `mkdi`, hit Tab once, nothing will happen, hit Tab once again to check it out.**
 
 Let's create another directory for specifically for this tutorial and go inside:
 ```bash
