@@ -6,5 +6,5 @@ You can find more details in this course: [Learn the command line](https://openc
 
 ## Git / GitHub
 Before anything, set up your GitHub account by following instructions in [Setup your git account](Setup-your-git-account)    
-Follow this short introduction: [Get familiar with git](Get familiar with git)    
+Follow this short introduction: [Getting familiar with git](Getting-familiar-with-git)    
 You can find more details in this course: https://openclassrooms.com/en/courses/7476131-manage-your-code-project-with-git-and-github
