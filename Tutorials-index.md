@@ -1,7 +1,7 @@
 If you don't know what `bash` and `git` are, or have limited experience with programming, don't worry, we have made a set of tutorials to help you getting familiar with those!
 
 ## Bash / terminal
-Follow this short introduction: [Getting familiar with the terminal and command lines](Getting familiar with the terminal and command lines)     
+Follow this short introduction: [Getting familiar with the terminal and command lines](Getting-familiar-with-the-terminal-and-command-lines)     
 You can find more details in this course: [Learn the command line](https://openclassrooms.com/en/courses/4614926-learn-the-command-line-in-terminal)
 
 ## Git / GitHub
