@@ -197,7 +197,7 @@ chmod +x hello_world_2.sh
 
 
 <br></br>
-## Customizing your PS1
+## Customizing your prompt
 On the T3, open `~/.bashrc` (`~` means your home directory) and add the following lines:
 ```
 NC="\[\e[0m\]"
