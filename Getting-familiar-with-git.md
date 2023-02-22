@@ -567,3 +567,21 @@ index a66926d..4b67ed3 100644
 
 From this you know that the difference is that you added the line `My name is ...`    
 You can also view changes in most IDE, like VSCode.
+
+
+<br></br>
+## Advanced git
+
+Sometimes it happens that you have changes you don't want to commit now, and you want to pull changes from the main, or need to do it to solve conflicts for making a PR. This can become quite cumbersome. Here is a way to do this:
+```bash
+git add -u .
+git commit -m "Commit before pulling"
+git pull --rebase origin main
+# You might need to solve conflicts at this stage, follow instructions from git, you can abort at any time
+git reset HEAD~
+```
+
+Some explanations:
+* `git add -u .` add all files to the commit list.     
+* `git pull --rebase origin main` pulls changes from main, putting your commits on top.     
+* `git reset HEAD~` removes your commit "Commit before pulling" without discarding any changes!
