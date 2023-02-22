@@ -197,13 +197,8 @@ chmod +x hello_world_2.sh
 
 
 <br></br>
-## Using an IDE
-We warmly recommend that you use an IDE to program, for instance VSCode. But knowing the basics of UNIX command line is a must for efficiently doing some operations otherwise cumbersome, like listing certain files to check their existence or number, or finding some information in a log file.
-
-
-<br></br>
-## Customize your PS1
-Open `~/.bashrc` (`~` means your home directory) and add the following lines:
+## Customizing your PS1
+On the T3, open `~/.bashrc` (`~` means your home directory) and add the following lines:
 ```
 NC="\[\e[0m\]"
 GREEN="\[\e[00;32m\]"
@@ -212,3 +207,8 @@ export PS1="$GREEN[\\u@\\H \t] $BLUE_BOLD\w\n${NC}$ "
 ```
 
 After that log out and in again. You should have a beautiful prompt :smiley: 
+
+
+<br></br>
+## Using an IDE
+We warmly recommend that you use an IDE to program, for instance VSCode. But knowing the basics of UNIX command line is a must for efficiently doing some operations otherwise cumbersome, like listing certain files to check their existence or number, or finding some information in a log file.
