@@ -177,6 +177,23 @@ cat log.out | grep "test" | wc -l
 ```
 You should see `10` as output of this command.
 
+A last useful command is `echo`. It just outputs what you give it as input. It is very useful to create a file for instance:
+```bash
+echo "#!/bin/bash" > hello_world_2.sh
+echo "echo Hello World!" >> hello_world_2.sh
+```
+Note that we used `>>` to append some more content to the file as `>` creates a new file each time.    
+Check the content of the file and execute it. Yes, you already know how to do that :wink: 
+<details>
+<summary>Solution</summary>
+<br>
+<pre>
+cat hello_world_2.sh
+chmod +x hello_world_2.sh
+./hello_world_2.sh
+</pre>
+</details>
+
 
 <br></br>
 ## Using an IDE
