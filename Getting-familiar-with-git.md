@@ -569,6 +569,11 @@ From this you know that the difference is that you added the line `My name is ..
 You can also view changes in most IDE, like VSCode.
 
 
+### Install the FW
+Congratulations! You finished this tutorial! You can now install the framework (FW) following instructions in the [Installation](Installation) page.
+
+
+
 <br></br>
 ## Advanced git
 
