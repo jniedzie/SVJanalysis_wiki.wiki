@@ -1,6 +1,7 @@
 ### Prerequisites
 Before you install the FW, you need to set up your git account.    
-Check instructions in [Setup your git account](Setup-your-git-account).
+Check instructions in [Setup your git account](Setup-your-git-account).      
+If you've never heard about `git` or need a refresher, have a look at this [tutorial](Getting-familiar-with-git)!
 
 ### Installation instructions
 To install the FW simply do:
