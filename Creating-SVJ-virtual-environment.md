@@ -91,8 +91,8 @@ conda install -c conda-forge shap
 conda install -c conda-forge imageio
 
 # To visualize PyTorch architectures
-conda install graphviz python-graphviz
-pip install hiddenlayer
+conda install graphviz
+conda install -c conda-forge torchview
 ```
 Important: on `lxplus` `conda` may complain a bit about non-existing or unaccessible directories - patiently create these directories and change permissions as advised by `conda`. It should work.
 
