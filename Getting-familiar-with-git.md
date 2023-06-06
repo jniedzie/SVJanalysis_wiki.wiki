@@ -99,7 +99,7 @@ git commit -m "First commit" README.md
 ```
 **Note: The text after -m is essential, it describes your commit. Try to use short and accurate description. Text like `-m "change"` are prohibited.**
 
-**Note 2: You do not need to add `README.md` in this last command. `git commit -m "First commit"` will commit all files that are in the list of tracked files and that have changed. This is useful if you have multiple changes and only make a commit for some of the modified files.**
+**Note 2: You do not need to add `README.md` in this last command. `git commit -m "First commit"` will commit all files that are in the list of tracked files and that have changed. This is useful if you have multiple changes and only make a commit for some of the modified files. The syntax is `git commit -m "message" file1 file2 file3`**
 
 You can check the list of commits done by using `git log`:
 ```
