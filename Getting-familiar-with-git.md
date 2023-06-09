@@ -579,6 +579,7 @@ Congratulations! You finished this tutorial! You can now install the framework (
 
 Sometimes it happens that you have changes you don't want to commit now, and you want to pull changes from the main, or need to do it to solve conflicts for making a PR. This can become quite cumbersome. Here is a way to do this:
 ```bash
+# Go to the root of the repository
 git add -u .
 git commit -m "Commit before pulling"
 git pull --rebase origin main
