@@ -16,6 +16,9 @@
 * [Reading/Writing ROOT files to Storage Element](Reading-Writing-ROOT-files-to-Storage-Element)
 * [Submitting jobs](Submitting-jobs)
 
+### Useful scripts
+* [Useful scripts shipped with this repo](Useful-scripts)
+
 ### Obtaining PFNanoAOD
 * [PFNanoAOD production from CMSSW MiniAOD](PFNanoAOD-production-from-CMSSW-MiniAOD)
 * [Conversion to PFNanoAOD](Conversion-to-PFNanoAOD)
