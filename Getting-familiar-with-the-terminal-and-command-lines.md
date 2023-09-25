@@ -82,8 +82,11 @@ Actually, we don't like the name of that file, let's rename it using `mv`:
 ```bash
 mv test_copy.txt test2.txt
 ```
-and check that the file has been renamed using `ls`.
-
+and check that the file has been renamed using `ls`:
+```bash
+ls -lrth
+```
+Here we added the `lrth` option flags, to list file (`l`), ordered by time (`t`), in reversed order (`r`), and showing their size in a human readable format (`h`). This is very useful when you have a list of files in a directory (e.g. a list of config files), and know you need to update the last script.
 
 ### Your first python and bash scripts
 Let's create a small Python script. Take a deep breath and type the following command line:
