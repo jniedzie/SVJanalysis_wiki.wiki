@@ -21,4 +21,4 @@ Use the jobSubmitter (example [here](https://github.com/jniedzie/SVJanalysis_wik
 ```
 dasgoclinet -query "file dataset=/QCD_Pt_1000to1400_TuneCP5_13TeV_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v1/MINIAODSIM"
 ```
-2. Find the `era` and `conditions` for your MiniAODs (check [here](https://gitlab.cern.ch/cms-nanoAOD/nanoaod-doc/-/wikis/Releases/NanoAODv9)) and add them to the flags in the config ([example](XXX))
+2. Find the `era` and `conditions` for your MiniAODs (check [here](https://gitlab.cern.ch/cms-nanoAOD/nanoaod-doc/-/wikis/Releases/NanoAODv9)) and add them to the flags in the config ([example](https://github.com/eth-svj/SVJanalysis/blob/main/jobSubmitter/configs/examples/producePFNanoAOD.py#L121))
