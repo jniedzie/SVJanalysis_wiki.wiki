@@ -27,7 +27,7 @@ ssh -XY username@t3ui01.psi.ch
 ## Discover basic command lines
 We will now learn about the basic and most useful command lines.
 
-### Directories and files basics: `pwd`, `ls`, `cd`, `mkdir`
+### Directories and files basics: `pwd`, `ls`, `cd`, `mkdir`, `mv`, `cp`
 First, to check where you are on the machine, use `pwd`:
 ```bash
 pwd
