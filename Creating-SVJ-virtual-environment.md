@@ -1,5 +1,5 @@
 This page explains how to create a virtual environment to run the framework, including using the Machine Learning Framework.    
-**Important note:** If you are a student, you should skip this part and source Florian's virtual env. See instructions at the bottom of the [Setup](Setup) page.
+**Important note:** If you are a semester project student, you should skip this part and source Florian's virtual env. See instructions at the bottom of the [Setup](Setup) page.
 
 ### Install `conda`
 We recommend creating a virtual environment with Coffea run Coffea-based code in this repository. `conda` is already installed on `lxplus` machines, but this is not the case at `t3ui01.psi.ch`         
