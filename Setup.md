@@ -6,7 +6,7 @@ You should do it after every new login.
 
 This also activates your virtual environment, provided it's called `svj`. Else, change the name of the virtual env.
 
-If you are new to the group, you can first use Florian's virtual environment by replacing:
+If you are new to the group or stay for a semester project, you can first use Florian's virtual environment by replacing:
 ```bash
 __set_conda svj
 ```
