@@ -5,13 +5,15 @@
 * [Getting familiar with the terminal and command lines](Getting-familiar-with-the-terminal-and-command-lines)
 * [Getting familiar with git](Getting-familiar-with-git)
 
-### Introduction to the framework
-* [Framework workflow](Framework-workflow)
+### Setup
 * [Setup your git account](Setup-your-git-account)
 * [Installation](Installation)
 * [Creating SVJ virtual environment](Creating-SVJ-virtual-environment)
 * [CMSSW at PSI T3](CMSSW-at-PSI-T3)
 * [Setup](Setup)
+
+### Introduction to the framework
+* [Framework workflow](Framework-workflow)
 * [Warnings](Warnings)
 * [Reading/Writing ROOT files to Storage Element](Reading-Writing-ROOT-files-to-Storage-Element)
 * [Submitting jobs](Submitting-jobs)
