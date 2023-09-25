@@ -26,7 +26,7 @@ See the usage of the different scripts (link to the dedicated pages below and in
 By a succession of pre-selection and branch production, the user produces his/her NTuples for analysis.
 
 ## Analysis
-`PFNanoAOD` files can be then be read to:
+`PFNanoAOD` files can be then read to:
 * produce 1D and 2D histograms
 * make stack plots
 * train models defined in the ML framework.    
