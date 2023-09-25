@@ -38,7 +38,12 @@ you should see:
 ```
 This is called your home directory. This is where you always end up when you log in.
 
-You can check what is in your home directory by using `ls`. For now there should not be anything. So let's create a directory:
+You can check what is in your home directory by using `ls`:
+```bash
+ls
+```
+
+For now there should not be anything. So let's create a directory:
 ```bash
 mkdir tutorials
 ```
@@ -58,6 +63,27 @@ Great! Now where are we already? :confused: Yes, let's do `pwd` :wink:, you shou
 ```
 /t3home/username/tutorials/terminal
 ```
+
+Let's check the content of the directory with `ls`, not surprisingly it's empty :wink:. Let's create a file and check that it is in the current directory:
+```bash
+touch test.txt
+ls
+```
+
+`touch` just creates an empty file if it does not exist, or "touches" (updates it without editing it) the file if it already exists. You can directly create and edit a file with `vi`, this will be explained below.
+
+Make a copy of this file using `cp`:
+```bash
+cp test.txt test_copy.txt
+```
+and check that the new file exists using `ls`.
+
+Actually, we don't like the name of that file, let's rename it using `mv`:
+```bash
+mv test_copy.txt test2.txt
+```
+and check that the file has been renamed using `ls`.
+
 
 ### Your first python and bash scripts
 Let's create a small Python script. Take a deep breath and type the following command line:
