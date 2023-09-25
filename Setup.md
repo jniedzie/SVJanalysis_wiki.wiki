@@ -15,3 +15,9 @@ with
 __set_conda /work/fleble/anaconda3/envs/svj13
 ```
 in `setup.sh`.
+
+To avoid doing this all the time, you can paste these instructions at the end of the `~/.bash_profile`:
+```bash
+cd SVJanalysis  # change the path to where you installed the FW if different
+source setup.sh
+```
