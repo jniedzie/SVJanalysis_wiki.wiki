@@ -1,9 +1,12 @@
-One of the things you'll need to use the ML framework is to create a config file that will be used for training and tests. 
+The information about training and evaluation of the ML models is stored in a python config file. In general you only need to make a copy of the default config you need to use. You can see all existing config files [here](https://github.com/eth-svj/SVJanalysis/tree/main/MLFramework/configs). The code inside of the config should be self-explanatory.
 
-Go to "configs" directory and copy one of the default configs. Inside of the config you will find settings that are mandatory and are used by the general Trainer and Evaluator classes, as well as some additional settings which will be passed to your specialized Trainer/Evaluator class. Below you'll find an explanation of the most important parts of the config file.
+Here is a detailed description of the config file:
 
-* Some models are trained on both background and signal, some on background data only. In case you want to train using signal samples, you'll get one model per signal point, which changes which data should be loaded and how we'll store the results. In order for the training/evaluation scripts to build correct input and output paths, you should set this flag to true if using signals for training:
+TODO!
 
+Inside of the config you will find settings that are mandatory and are used by the general Trainer and Evaluator classes, as well as some additional settings which will be passed to your specialized Trainer/Evaluator class. Below you'll find an explanation of the most important parts of the config file.
+
+* Some models are trained on both background and signal, some on background data only. In order for the training/evaluation scripts to build correct input and output paths, you should set this flag to true if using signals for training:
 ```python
 train_on_signal = True
 ```
@@ -15,14 +18,10 @@ training_general_settings = {
     "model_trainer_path": "module/architectures/TrainerBdt.py",
     "validation_data_fraction": 0.0,
     "test_data_fraction": 0.2,
-    "include_hlf": True,
-    "include_efp": True,
-    "hlf_to_drop": ['Energy', 'Flavor'],
 }
 ```
 
 * Select number of models to be trained when the training script is ran:
-
 ```python
 n_models = 100
 ```
