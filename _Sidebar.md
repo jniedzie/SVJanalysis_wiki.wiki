@@ -30,7 +30,7 @@
 * [Producing branches](Producing-branches)
 * [Merging NTuples](Merging-NTuples)
 
-### [ML Framework]
+### ML Framework
 * [ML framework workflow](ML-framework-workflow)
 * [Preparing config file](Preparing-config-file)
 * [Creating new Trainer class](Creating-new-Trainer-class)
