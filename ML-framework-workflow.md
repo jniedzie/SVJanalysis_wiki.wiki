@@ -1,17 +1,13 @@
-The ML framework allows to train different NN architectures, evaluate them and plot performance plots. The code is located in "MLFramework" directory. Before running any code in this directory, you'll need to create a conda environment with python 3 and install several modules. Refer to instructions in [Creating SVJ virtual environment](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Creating-SVJ-virtual-environment).
+The ML framework allows to train different ML models (BDT, NN, NAE, ...), evaluate them and plot performance plots. The code is located in the [MLFramework](https://github.com/eth-svj/SVJanalysis/tree/main/MLFramework) directory. Before running any code in this directory, you'll need to create a conda environment with python 3 and install several modules. Refer to instructions in [Creating SVJ virtual environment](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Creating-SVJ-virtual-environment).
 
 ### Preparing input data
 
-Before any training can be done, you need to prepare the input data. Depending on your use case, you may find some tips on that in one or more of the following sections:
-* [PFNanoAOD production from CMSSW MiniAOD](https://github.com/jniedzie/SVJanalysis_wiki/wiki/PFNanoAOD-production-from-CMSSW-MiniAOD)
-* [Conversion to PFNanoAOD](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Conversion-to-PFNanoAOD)
-* [Extending PFNanoAOD with minimal information](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Extending-PFNanoAOD-with-minimal-information)
-* [Producing branches](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Producing-branches)
-* [Merging NTuples](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Merging-NTuples)
+The ML FW takes `PFNanoAODSuper` as input.
+These are PFNanoAOD ROOT files, with 2 additional trees, one containing the cut flow information and the other containing the process cross-section. You can find more information in [Framework-workflow](Framework-workflow).
 
 ### Preparing config file
 
-Next step is to prepare the config file - instructions on how to do that: [Preparing config file](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Preparing-config-file)
+Next step is to prepare the config file - instructions on how to do that: [Preparing config file](Preparing-config-file)
 
 ### Training
 
