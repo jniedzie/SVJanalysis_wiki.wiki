@@ -30,9 +30,10 @@
 * [Producing branches](Producing-branches)
 * [Merging NTuples](Merging-NTuples)
 
-### [ML Framework](https://github.com/jniedzie/SVJanalysis_wiki/wiki/ML-framework)
-* [Preparing config file](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Preparing-config-file)
-* [Creating new Trainer class](https://github.com/jniedzie/SVJanalysis_wiki/wiki/Creating-new-Trainer-class)
+### [ML Framework]
+* [ML framework workflow](ML-framework-workflow)
+* [Preparing config file](Preparing-config-file)
+* [Creating new Trainer class](Creating-new-Trainer-class)
 
 ### Making plots
 * [Producing histograms](Producing-histograms)
