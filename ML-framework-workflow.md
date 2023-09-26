@@ -7,17 +7,14 @@ These are PFNanoAOD ROOT files, with 2 additional trees, one containing the cut 
 
 ### Preparing config file
 
-Next step is to prepare the config file - instructions on how to do that: [Preparing config file](Preparing-config-file)
+See instructions in [Preparing config file](Preparing-config-file).
 
 ### Training
-
-Training is done in `train.py` script. You should run it providing path to the config, for instance:
-
-```bash
-python train.py -c config/ae_default.py
-```
+See instructions in [Training](ML-FW-training).
 
 ### Producing evaluation objects
+
+See instructions in [Evaluation](ML-FW-evaluation).
 
 After the training is done, you'll need to produce files containing areas under ROC curves, AUCs, training metrics evolution etc. You can use `prepareEvaluationObjects.py` - you can select at the top of this script which objects you want to store (usually it's a good idea to start with `do_rocs = True` and other ones set to `False`). Then you can run the script providing path to the config (same as during the training):
 
@@ -26,6 +23,8 @@ python prepareEvaluationObjects.py -c configs/ae_default.py
 ```
 
 ### Plotting and analyzing results
+
+See instructions in [Analysis and plotting tools](ML-FW-analysis-and-plotting-tools).
 
 In the ML framework directory, in analysis subdirectory, you will find a few scripts that can visualize training results using the ROOT file created by `prepareEvaluationObjects.py`. They either take the same config path as an argument as before, or you need to specify paths to the ROOT file with evaluation objects at the top of the script. Here some examples of commands that may be useful:
 
