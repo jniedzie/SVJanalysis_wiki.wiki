@@ -33,6 +33,9 @@
 ### ML Framework
 * [ML framework workflow](ML-framework-workflow)
 * [Preparing config file](Preparing-config-file)
+* [Training](ML-FW-training)
+* [Evaluation](ML-FW-evaluation)
+* [Analysis and plotting tools](ML-FW-analysis-and-plotting-tools)
 * [Creating new Trainer class](Creating-new-Trainer-class)
 
 ### Making plots
