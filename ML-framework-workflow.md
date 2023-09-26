@@ -16,12 +16,6 @@ See instructions in [Training](ML-FW-training).
 
 See instructions in [Evaluation](ML-FW-evaluation).
 
-After the training is done, you'll need to produce files containing areas under ROC curves, AUCs, training metrics evolution etc. You can use `prepareEvaluationObjects.py` - you can select at the top of this script which objects you want to store (usually it's a good idea to start with `do_rocs = True` and other ones set to `False`). Then you can run the script providing path to the config (same as during the training):
-
-```bash
-python prepareEvaluationObjects.py -c configs/ae_default.py
-```
-
 ### Plotting and analyzing results
 
 See instructions in [Analysis and plotting tools](ML-FW-analysis-and-plotting-tools).
