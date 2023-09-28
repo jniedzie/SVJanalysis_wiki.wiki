@@ -1,5 +1,10 @@
-After the training is done, you'll need to produce files containing areas under ROC curves, AUCs, training metrics evolution etc. You can use `prepareEvaluationObjects.py` - you can select at the top of this script which objects you want to store (usually it's a good idea to start with `do_rocs = True` and other ones set to `False`). Then you can run the script providing path to the config (same as during the training):
+After the training is done, ROOT files containing "evaluation objects", e.g. ROCs, ROC AUCs, training metrics evolution etc...
 
 ```bash
-python prepareEvaluationObjects.py -c configs/ae_default.py
+python prepareEvaluationObjects.py -c configs/ae_default.py <evaluation_flags>
 ```
+
+Replace `<evaluation_flags>` by the flags you need to produce the evaluation objects you want. You can find a description of all evaluation flags with `python prepareEvaluationObjects.py -h`.
+
+**Important note:**    
+A script tailored for the NAE is set up to perform training, evaluation and plotting! See [run_nae_training_evaluation_and_plots_example.sh](https://github.com/eth-svj/SVJanalysis/blob/main/MLFramework/run_nae_training_evaluation_and_plots_example.sh).
