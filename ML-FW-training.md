@@ -10,4 +10,4 @@ Here is a short description of other important flags:
 * `-v`/`--first_model_number`: The training number of the first model that will be trained. The number of trainings to run from there is written in the config file. Will be inferred automatically if not provided. If sending several trainings in batch, we recommend doing one training per job and specifying the training number via this flag.
 
 **Important note:**    
-A script tailored for the NAE is set up to perform training, evaluation and plotting! See [run_nae_training_evaluation_and_plots_example.sh](https://github.com/eth-svj/SVJanalysis/blob/main/MLFramework/run_nae_training_evaluation_and_plots_example.sh).   
+A script tailored for the NAE is set up to perform training, evaluation and plotting! See [run_nae_training_evaluation_and_plots_example.sh](https://github.com/eth-svj/SVJanalysis/blob/main/MLFramework/run_nae_training_evaluation_and_plots_example.sh). You can find example usage in this script.
