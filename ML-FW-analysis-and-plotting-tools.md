@@ -12,5 +12,4 @@ python compareRocs.py
 ```
 
 **Important note:**    
-A script tailored for the NAE is set up to perform training, evaluation and plotting! See [run_nae_training_evaluation_and_plots_example.sh](https://github.com/eth-svj/SVJanalysis/blob/main/MLFramework/run_nae_training_evaluation_and_plots_example.sh).    
-You can see example usage in this script and [run_metrics_evolution_online.sh](https://github.com/eth-svj/SVJanalysis/blob/main/MLFramework/run_metrics_evolution_online.sh).
+A script tailored for the NAE is set up to perform training, evaluation and plotting! See [run_nae_training_evaluation_and_plots_example.sh](https://github.com/eth-svj/SVJanalysis/blob/main/MLFramework/run_nae_training_evaluation_and_plots_example.sh). You can find example usage in this script and [run_metrics_evolution_online.sh](https://github.com/eth-svj/SVJanalysis/blob/main/MLFramework/run_metrics_evolution_online.sh).
