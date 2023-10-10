@@ -99,6 +99,9 @@ pip install pytest
 
 # Installing modified version of the MDMM
 pip install mdmm && cd $(python -m site | grep "site-packages'," | cut -d"'" -f2)/mdmm && git clone git@github.com:the-moliver/mdmm.git && cd mdmm && git reset --hard f1edeb000fd191317d98e1f8cbb4f5a26fabfb5d && cd .. && cp mdmm/mdmm/mdmm.py . && rm -rf mdmm
+
+# To visualize ML trainings
+pip install comet_ml
 ```
 Important: on `lxplus` `conda` may complain a bit about non-existing or unaccessible directories - patiently create these directories and change permissions as advised by `conda`. It should work.
 
