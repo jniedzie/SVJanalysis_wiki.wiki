@@ -12,6 +12,7 @@
 * [CMSSW at PSI T3](CMSSW-at-PSI-T3)
 * [Setup](Setup)
 * [Mattermost](Mattermost)
+* [Comet](Comet)
 
 ### Introduction to the framework
 * [Framework workflow](Framework-workflow)
