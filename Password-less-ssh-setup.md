@@ -7,12 +7,12 @@ ssh-keygen -t rsa -b 4096 -f /home/$USER/.ssh/t3key
 
 Copy the public key to the remote host:
 ```bash
-ssh-copy-id user@t3ui01.psi.ch -i /home/$USER/.ssh/t3key
+ssh-copy-id <user>@t3ui01.psi.ch -i /home/$USER/.ssh/t3key
 ```
-where you have to replace user by your T3 username.
+where you have to replace `<user>` by your T3 username.
 
-Now try to login:
+Now try to login (replace `<user>` by your T3 username):
 ```bash
-ssh user@t3ui01.psi.ch
+ssh <user>@t3ui01.psi.ch
 ```
 You should be able to login without password!
