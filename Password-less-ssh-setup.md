@@ -16,7 +16,6 @@ Now try to login (replace `<user>` by your T3 username):
 ssh <user>@t3ui01.psi.ch
 ```
 
+
 Below is an example of a working execution of the above commands:    
 ![image](https://github.com/jniedzie/SVJanalysis_wiki/assets/69905035/5f036d32-8dce-4323-871f-61af085055f5)
-
-You should be able to login without password!
