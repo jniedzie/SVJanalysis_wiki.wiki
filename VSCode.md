@@ -1,19 +1,19 @@
 We recommend that you use VSCode. You can download VSCode here: https://code.visualstudio.com/download     
 The steps below explain how to connect to the T3 with VSCode.   
 
-Add these lines to your `~/.ssh/config` file on your laptop, replacing `user` by your T3 username.
+Add these lines to your `~/.ssh/config` file on your laptop, replacing `<user>` by your T3 username.
 ```
 Host t3ui01.psi.ch
         HostName t3ui01.psi.ch
-        User user
+        User <user>
 
 Host t3ui02.psi.ch
         HostName t3ui02.psi.ch
-        User user
+        User <user>
 
 Host t3ui03.psi.ch
         HostName t3ui03.psi.ch
-        User user
+        User <user>
 ```
 
 Connect to the T3 in a terminal, do to where you installed the FW:
@@ -55,4 +55,4 @@ Now:
 * Close the window and open a new empty VSCode window.
 * Below `t3ui01.psi.ch` you should now see `svj_analysis (Workspace)`. Click on the small window to `Connect in New Window`. This automatically opens the repository (after your enter your password).
 
-To avoid entering your password all the time, follow instructions here: [Password-less ssh setup](Password-less-ssh-setup)
+If not already done, to avoid entering your password all the time, follow instructions here: [Password-less ssh setup](Password-less-ssh-setup).
