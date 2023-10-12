@@ -8,7 +8,7 @@
 ### Setup
 * [Password-less ssh setup](Password-less-ssh-setup)
 * [Setup your git account](Setup-your-git-account)
-* [Installation](Framework installation)
+* [Framework installation](Installation)
 * [Creating SVJ virtual environment](Creating-SVJ-virtual-environment)
 * [CMSSW at PSI T3](CMSSW-at-PSI-T3)
 * [Setup](Setup)
