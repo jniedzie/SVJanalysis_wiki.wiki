@@ -11,6 +11,7 @@
 * [Creating SVJ virtual environment](Creating-SVJ-virtual-environment)
 * [CMSSW at PSI T3](CMSSW-at-PSI-T3)
 * [Setup](Setup)
+* [VScode](VSCode)
 * [Mattermost](Mattermost)
 * [Comet](Comet)
 
