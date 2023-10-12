@@ -7,7 +7,7 @@ ssh-keygen -t rsa -b 4096 -f /home/$USER/.ssh/t3key
 
 Copy the public key to the remote host:
 ```bash
-ssh-copy-id <user>@t3ui01.psi.ch -i /home/$USER/.ssh/t3key
+ssh-copy-id -i /home/$USER/.ssh/t3key <user>@t3ui01.psi.ch
 ```
 where you have to replace `<user>` by your T3 username.
 
