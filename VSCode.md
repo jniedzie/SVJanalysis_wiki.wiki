@@ -55,4 +55,4 @@ Now:
 * Close the window and open a new empty VSCode window.
 * Below `t3ui01.psi.ch` you should now see `svj_analysis (Workspace)`. Click on the small window to `Connect in New Window`. This automatically opens the repository (after your enter your password).
 
-To avoid entering your password all the time, follow instructions here: [Password-less ssh setup]
+To avoid entering your password all the time, follow instructions here: [Password-less ssh setup](Password-less-ssh-setup)
