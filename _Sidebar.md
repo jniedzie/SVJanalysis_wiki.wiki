@@ -6,8 +6,9 @@
 * [Getting familiar with git](Getting-familiar-with-git)
 
 ### Setup
+* [Password-less ssh setup](Password-less-ssh-setup)
 * [Setup your git account](Setup-your-git-account)
-* [Installation](Installation)
+* [Installation](Framework installation)
 * [Creating SVJ virtual environment](Creating-SVJ-virtual-environment)
 * [CMSSW at PSI T3](CMSSW-at-PSI-T3)
 * [Setup](Setup)
