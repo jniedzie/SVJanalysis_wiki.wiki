@@ -11,6 +11,11 @@ And then mount the T3 `/work` folder in this folder (replace `<username>` by you
 ```bash
 sudo sshfs -o allow_other <username>@t3ui01.psi.ch:/work/<username>/ ~/t3work
 ```
-You can mount any folder
+You can mount any folder on the T3 that is under `/work` and `/t3home` by changing the path to the T3 that you mount. You MUST NOT mount the storage element!
 
 Now you can open the folder on `~/t3work` directly on your laptop (using your usual file explorer, e.g. Finder on MacOS).
+
+Interrupting the internet connection of the laptop can mess up with `sshfs`.  To avoid issues, you can unmount the T3:
+```bash
+sudo fusermount -u ~/t3work
+```
