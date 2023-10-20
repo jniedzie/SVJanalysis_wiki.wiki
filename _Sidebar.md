@@ -42,6 +42,7 @@
 * [Evaluation](ML-FW-evaluation)
 * [Analysis and plotting tools](ML-FW-analysis-and-plotting-tools)
 * [Creating new Trainer class](Creating-new-Trainer-class)
+* [Comet](Comet-usage)
 * [Specific instructions for NAE](Specific-instructions-for-NAE)
 
 ### Making plots
