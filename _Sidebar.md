@@ -15,7 +15,7 @@
 * [VScode](VSCode)
 * [SSHFS](SSHFS)
 * [Mattermost](Mattermost)
-* [Comet](Comet)
+* [Comet](Comet-setup)
 
 ### Introduction to the framework
 * [Framework workflow](Framework-workflow)
