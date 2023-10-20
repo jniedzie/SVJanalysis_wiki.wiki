@@ -1,7 +1,7 @@
 You can use SSHFS to navigate through you files on the T3 you can use `sshfs`.     
 First install `sshfs` (this depends on your OS):
 * For Linux: `sudo apt-get install sshfs`
-* For MacOS: ...    
+* For MacOS: Download and install the 2 packages on this page: https://osxfuse.github.io/. You will have to allow the extension to run. This can be painful on old MacOS version.
 
 Then create a folder somewhere on your laptop where you want to access the T3, e.g.:
 ```bash
