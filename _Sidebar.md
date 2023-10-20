@@ -13,6 +13,7 @@
 * [CMSSW at PSI T3](CMSSW-at-PSI-T3)
 * [Setup](Setup)
 * [VScode](VSCode)
+* [SSHFS](SSHFS)
 * [Mattermost](Mattermost)
 * [Comet](Comet)
 
