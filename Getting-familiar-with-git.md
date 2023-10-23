@@ -184,6 +184,8 @@ At this stage, another team member should review your changes, approve them and 
 
 For this tutorial we will merge the PR ourselves. Click on `Merge pull request` and `Confirm merge`. Click on `Code`, you should now see your `hello_world.sh` file on the remote branch main!
 
+**Important note**: In real life, you would not merge your own PR, but only open it, and let your colleagues review your work. They will make comments and you can push commits to answer those comments. Once they are happy with the code, they will merge it!
+
 ### Resolving your first conflict!
 Let's imagine that a colleague decided to write different than yours and make a PR. There will be a conflict!
 We will here simulate such a situation:
