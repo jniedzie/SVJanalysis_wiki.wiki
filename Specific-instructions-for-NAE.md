@@ -20,6 +20,8 @@ The evaluation on the new samples and defaults plots for these new samples will 
 ### Producing best epoch information
 The script [produce_best_epoch_info_example.sh](https://github.com/eth-svj/SVJanalysis/blob/main/MLFramework/produce_best_epoch_info_example.sh) determines the best epoch number of the NAE trainings and writes this information along with others in a file, for the selected trainings and configs. Make a copy of this example script and edit it to your needs.     
 
+You should check the plots produced to find the best epoch to verify if the point of EMD increase was correctly found. In particular, you should adapt the value of the `-avg` flag. This depends on the number of parameter updates per epoch.
+
 ### Making AUC tables
 The script [run_auc_tables_example.sh](https://github.com/eth-svj/SVJanalysis/blob/main/MLFramework/run_auc_tables_example.sh) produces AUC tables for the selected trainings and configs. Make a copy of this example script and edit it to your needs.    
 
