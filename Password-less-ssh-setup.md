@@ -2,12 +2,12 @@ To ssh to the T3 without having to type your password all the time (also works f
 
 Create a public-private key pair using, press `Enter` to have an empty passphrase:
 ```bash
-ssh-keygen -t rsa -b 4096 -f /home/$USER/.ssh/t3key
+ssh-keygen -t rsa -b 4096 -f ${HOME}/.ssh/t3key
 ```
 
 Copy the public key to the remote host:
 ```bash
-ssh-copy-id -i /home/$USER/.ssh/t3key <user>@t3ui01.psi.ch
+ssh-copy-id -i ${HOME}/.ssh/t3key <user>@t3ui01.psi.ch
 ```
 where you have to replace `<user>` by your T3 username.
 
