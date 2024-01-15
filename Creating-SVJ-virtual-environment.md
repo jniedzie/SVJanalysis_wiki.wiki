@@ -48,6 +48,7 @@ echo -e "\n=== Installing scikit-learn ==="
 mamba install -c anaconda "scikit-learn>=0.24"
 #echo -e "\n=== Installing tensorflow ==="
 #echo "Check tensorflow version! Tenserflow 2 needed!"
+# commented out because was getting issues, done with pip below
 #mamba install -c conda-forge tensorflow
 echo -e "\n=== Installing keras ==="
 mamba install -c conda-forge keras
