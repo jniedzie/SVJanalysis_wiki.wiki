@@ -132,7 +132,7 @@ It may be that installing the virtual env takes forever on lxplus. If so, instal
 ### Use virtual environment
 Activate your virtual environment:
 ```
-conda activate svj
+mamba activate svj
 ```
 
 It is also possible to do:
