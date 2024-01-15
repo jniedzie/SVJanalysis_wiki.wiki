@@ -12,7 +12,7 @@ __set_conda svj
 ```
 with
 ```bash
-__set_conda /work/fleble/anaconda3/envs/svj14
+__set_conda /work/fleble/miniforge3/envs/svj14
 ```
 in `setup.sh`.
 
