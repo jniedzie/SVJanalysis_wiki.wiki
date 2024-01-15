@@ -108,12 +108,6 @@ pip install tensorflow
 echo -e "\n=== Installing energyflow ==="
 pip install energyflow
 
-# Need to use this specific command line because GPU node at T3 have CUDA 10.0
-#pip install torch==1.4.0 -f https://download.pytorch.org/whl/cu100/torch_stable.html
-#pip install torchmetrics
-#echo -e "\n=== Installing torch view ==="
-#mamba install -c conda-forge torchview
-
 # Install DataFrame Image package
 pip install dataframe_image
 
