@@ -1,7 +1,11 @@
 This page explains how to create a virtual environment to run the framework, including using the Machine Learning Framework.    
 **Important note:** If you are a semester project student, you should skip this part and source Florian's virtual env. See instructions at the bottom of the [Setup](Setup) page.
 
-### Install `conda`
+### Install Micromamba
+Follow the instructions [here](https://github.com/conda-forge/miniforge#install) to install micromamba.
+At PSI T3, because your home has limited storage, you should install `conda` in `/work/<username>/miniforge3`.
+
+### Install `conda` **[DEPRECATED]**
 We recommend creating a virtual environment with Coffea run Coffea-based code in this repository. `conda` is already installed on `lxplus` machines, but this is not the case at `t3ui01.psi.ch`         
 If you need to install `conda`, go to https://conda.io/projects/conda/en/latest/user-guide/install/linux.html#installing-on-linux and follow instructions there.     
 At PSI T3, because your home has limited storage, you should install `conda` in `/work/<username>/anaconda3`.
