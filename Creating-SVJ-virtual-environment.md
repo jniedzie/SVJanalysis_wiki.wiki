@@ -2,7 +2,7 @@ This page explains how to create a virtual environment to run the framework, inc
 **Important note:** If you are a semester project student, you should skip this part and source Florian's virtual env. See instructions at the bottom of the [Setup](Setup) page.
 
 ### Install Micromamba
-Follow the instructions [here](https://github.com/conda-forge/miniforge#install) to install micromamba.
+Follow the instructions [here](https://github.com/conda-forge/miniforge#install) to install micromamba.     
 At PSI T3, because your home has limited storage, you should install `conda` in `/work/<username>/miniforge3`.
 
 ### Install `conda` **[DEPRECATED]**
