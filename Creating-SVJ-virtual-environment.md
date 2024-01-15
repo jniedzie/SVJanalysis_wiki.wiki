@@ -3,7 +3,8 @@ This page explains how to create a virtual environment to run the framework, inc
 
 ### Install Micromamba
 Follow the instructions [here](https://github.com/conda-forge/miniforge#install) to install micromamba.     
-At PSI T3, because your home has limited storage, you should install `conda` in `/work/<username>/miniforge3`.
+At PSI T3, because your home has limited storage, you should install `conda` in `/work/<username>/miniforge3`.    
+Usage is just like `conda` but instead type `micromamba`.
 
 ### Install `conda` **[DEPRECATED]**
 We recommend creating a virtual environment with Coffea run Coffea-based code in this repository. `conda` is already installed on `lxplus` machines, but this is not the case at `t3ui01.psi.ch`         
