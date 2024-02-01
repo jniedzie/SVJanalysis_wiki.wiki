@@ -83,6 +83,10 @@ mamba install paramiko
 echo -e "\n=== Installing bayesian-optimization ==="
 mamba install -c conda-forge bayesian-optimization
 
+echo -e "\n=== Installing optuna ==="
+mamba install -c conda-forge optuna
+mamba install -c conda-forge python-kaleido
+
 echo -e "\n=== Installing ROOT ==="
 mamba install -c conda-forge root
 
