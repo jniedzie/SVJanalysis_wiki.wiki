@@ -26,7 +26,7 @@ mamba activate ${name}
 echo -e "\n=== Installing xrootd ==="
 mamba install -c conda-forge xrootd
 echo -e "\n=== Installing coffea ==="
-mamba install -c conda-forge coffea">=0.7.8"
+mamba install -c conda-forge coffea"=0.7.22"
 # For easier calculations with vectors
 echo -e "\n=== Installing vector ==="
 mamba install -c conda-forge vector
