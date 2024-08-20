@@ -119,6 +119,8 @@ pip install pytest
 
 pip install torchviz
 
+pip install pyshaper
+
 # Installing modified version of the MDMM
 export OLD_PWD=$PWD
 pip install mdmm && cd $(python -m site | grep "site-packages'," | cut -d"'" -f2)/mdmm && git clone git@github.com:fleble/mdmm.git && cp mdmm/mdmm/mdmm.py . && rm -rf mdmm
