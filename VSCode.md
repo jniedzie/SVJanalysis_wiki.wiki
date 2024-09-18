@@ -29,7 +29,7 @@ Put these lines in a file called `svj_analysis.code-workspace`:
         }
     ],
     "settings": {
-        "python.defaultInterpreterPath": "/work/fleble/anaconda3/envs/svj13/bin/python",
+        "python.defaultInterpreterPath": "/work/fleble/anaconda3/envs/svj14/bin/python",
         "python.analysis.extraPaths": [
             ".",
             "./utilities",
