@@ -56,3 +56,15 @@ Now:
 * Below `t3ui01.psi.ch` you should now see `svj_analysis (Workspace)`. Click on the small window to `Connect in New Window`. This automatically opens the repository (after your enter your password).
 
 If not already done, to avoid entering your password all the time, follow instructions here: [Password-less ssh setup](Password-less-ssh-setup).
+
+Install the following extensions:
+* Python
+* Pylance
+* Python Debugger
+* isort
+* Jupyter
+* Jupyter Notebook Renderers
+* LaTex Workshop
+* LTex - LanguageTool grmamer / spell checking
+* ROOT file viewer
+* vscode-pdf
