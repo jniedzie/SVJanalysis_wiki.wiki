@@ -72,7 +72,7 @@ Install the following extensions:
 * Jupyter
 * Jupyter Notebook Renderers
 * LaTex Workshop
-* LTex - LanguageTool grmamer / spell checking
+* LTex - LanguageTool grammar / spell checking
 * ROOT file viewer
 * vscode-pdf
 
