@@ -1,6 +1,8 @@
 We recommend that you use VSCode. You can download VSCode here: https://code.visualstudio.com/download     
 The steps below explain how to connect to the T3 with VSCode.   
 
+## Setup `~/.ssh/config`
+
 Add these lines to your `~/.ssh/config` file on your laptop, replacing `<user>` by your T3 username.
 ```
 Host t3ui01.psi.ch
@@ -16,7 +18,9 @@ Host t3ui03.psi.ch
         User <user>
 ```
 
-Connect to the T3 in a terminal, do to where you installed the FW:
+## Create your workspace
+
+Connect to the T3 in a terminal, go to where you installed the FW:
 ```bash
 cd ~/SVJanalysis
 ```
@@ -57,6 +61,9 @@ Now:
 
 If not already done, to avoid entering your password all the time, follow instructions here: [Password-less ssh setup](Password-less-ssh-setup).
 
+
+## Install recommended extensions
+
 Install the following extensions:
 * Python
 * Pylance
@@ -68,3 +75,12 @@ Install the following extensions:
 * LTex - LanguageTool grmamer / spell checking
 * ROOT file viewer
 * vscode-pdf
+
+This has to be done on the remote server.    
+You can also install the extensions you want locally on your laptop!
+
+
+## Setup extensions
+
+Type F1 and search for `Remote-SSH: Settings`.
+There set the `Max Reconnection Attempts` to 1.
