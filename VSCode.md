@@ -1,7 +1,7 @@
 We recommend that you use VSCode. You can download VSCode here: https://code.visualstudio.com/download     
 The steps below explain how to connect to the T3 with VSCode.   
 
-## Setup `~/.ssh/config`
+## Setup your `~/.ssh/config`
 
 Add these lines to your `~/.ssh/config` file on your laptop, replacing `<user>` by your T3 username.
 ```
