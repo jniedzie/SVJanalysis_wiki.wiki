@@ -82,6 +82,6 @@ You can also install the extensions you want locally on your laptop!
 
 ## Setup extensions
 
-Type F1 and search for `Remote-SSH: Settings`.
-There set the `Max Reconnection Attempts` to 1.
+Type F1 and search for `Remote-SSH: Settings`.    
+There set the `Max Reconnection Attempts` to 1.     
 In case you loose internet connection, VSCode will automatically try to reconnect and after 3 failed attempt, your IP will be banned from the T3. This configuration change is to avoid that this happens! 
