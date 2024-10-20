@@ -16,6 +16,7 @@
 * [SSHFS](SSHFS)
 * [Mattermost](Mattermost)
 * [Comet](Comet-setup)
+* [LXPLUS](LXPLUS)
 
 ### Introduction to the framework
 * [Framework workflow](Framework-workflow)
