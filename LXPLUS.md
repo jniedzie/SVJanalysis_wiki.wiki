@@ -9,7 +9,7 @@ First, you need to subscribe to the following service: https://resources.web.cer
 
 By default not much storage is given in the LXPLUS home, extend it to 10 GB here: https://resources.web.cern.ch/resources/Manage/AFS/Settings.aspx
 
-VScode will store lots of data over time. To avoid running out of memory in your home, set to the server install path to your EOS space, `/eos/home-<u>/<username>`, e.g.:   
+VScode will store lots of data over time. To avoid running out of memory in your home, Type F1, search for `Remote-SSH: Settings`, and set the server install path to your EOS space, `/eos/home-<u>/<username>`, e.g.:   
 ![image](https://github.com/user-attachments/assets/1c0445f1-ea92-423f-bac6-968eed1e7595)
 
 EOS is super slow, only store data there, not your code!     
