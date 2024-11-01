@@ -5,6 +5,8 @@ You do not need to use LXPLUS unless you do one of the following:
 * Use LXPLUS GPUs
 * Use some software which cannot be run on the PSI T3 (e.g. FCCsw?)
 
+First, you need to subscribe to the following service: https://resources.web.cern.ch/resources/Manage/AFS/Subscribe.aspx and click on `Subscribe to AFS`. Otherwise the following message will appear `Connection closed by 188.185.16.176 port 22` and no connection can be established.
+
 By default not much storage is given in the LXPLUS home, extend it to 10 GB here: https://resources.web.cern.ch/resources/Manage/AFS/Settings.aspx
 
 VScode will store lots of data over time. To avoid running out of memory in your home, set to the server install path to your EOS space, `/eos/home-<u>/<username>`, e.g.:   
