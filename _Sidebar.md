@@ -6,7 +6,7 @@
 * [Getting familiar with git](Getting-familiar-with-git)
 
 ### Setup
-* [PSI T3 account](T3-account)
+* [PSI T3 account](PSI-T3-account)
 * [LXPLUS](LXPLUS)
 * [GRID Certificate](GRID-certificate)
 * [Password-less ssh setup](Password-less-ssh-setup)
