@@ -3,7 +3,7 @@
 LXPLUS is the computing infrastructure at CERN.     
 You do not need to use LXPLUS unless you do one of the following:
 * Use LXPLUS GPUs
-* Use some software which cannot be run on the PSI T3 (e.g. FCCsw?)
+* Use some software which cannot be run at the PSI T3 (e.g. FCC software)
 
 First, you need to subscribe to the following service: https://resources.web.cern.ch/resources/Manage/AFS/Subscribe.aspx and click on `Subscribe to AFS`. Otherwise the following message will appear `Connection closed by 188.185.16.176 port 22` and no connection can be established.
 
