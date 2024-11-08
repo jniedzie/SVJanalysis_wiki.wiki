@@ -6,6 +6,8 @@
 * [Getting familiar with git](Getting-familiar-with-git)
 
 ### Setup
+* [T3 account](T3-account)
+* [GRID Certificate](GRID-certificate)
 * [Password-less ssh setup](Password-less-ssh-setup)
 * [Setup your git account](Setup-your-git-account)
 * [Framework installation](Installation)
