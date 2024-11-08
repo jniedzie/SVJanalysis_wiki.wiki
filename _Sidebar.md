@@ -5,21 +5,22 @@
 * [Getting familiar with the terminal and command lines](Getting-familiar-with-the-terminal-and-command-lines)
 * [Getting familiar with git](Getting-familiar-with-git)
 
-### Setup
+### General setup
 * [PSI T3 account](PSI-T3-account)
 * [LXPLUS](LXPLUS)
 * [GRID Certificate](GRID-certificate)
 * [Password-less ssh setup](Password-less-ssh-setup)
 * [Setup your git account](Setup-your-git-account)
-* [Framework installation](Installation)
-* [Creating SVJ virtual environment](Creating-SVJ-virtual-environment)
 * [CMSSW at PSI T3](CMSSW-at-PSI-T3)
-* [Setup](Setup)
 * [VScode](VSCode)
 * [SSHFS](SSHFS)
 * [Mattermost](Mattermost)
 * [Comet](Comet-setup)
 
+### Framework setup
+* [Framework installation](Installation)
+* [Creating SVJ virtual environment](Creating-SVJ-virtual-environment)
+* [Setup](Setup)
 
 ### Introduction to the framework
 * [Framework workflow](Framework-workflow)
