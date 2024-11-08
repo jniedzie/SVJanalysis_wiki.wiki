@@ -7,4 +7,4 @@ This is needed for `cmsrel` and `scram` to be defined. If you work from another 
 ```
 which scram
 ```
-NB: installation of a CMSSW release cannot happen on the storage element i.e., `/pnfs/psi.ch/cms/trivcat/store/user/${USER}`. Use your home area instead
+NB: installation of a CMSSW release cannot happen on the storage element i.e., `/pnfs/psi.ch/cms/trivcat/store/user/${USER}`. Use your home area instead, or `work/${USER}` instead.
