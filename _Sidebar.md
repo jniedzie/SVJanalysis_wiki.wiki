@@ -6,7 +6,8 @@
 * [Getting familiar with git](Getting-familiar-with-git)
 
 ### Setup
-* [T3 account](T3-account)
+* [PSI T3 account](T3-account)
+* [LXPLUS](LXPLUS)
 * [GRID Certificate](GRID-certificate)
 * [Password-less ssh setup](Password-less-ssh-setup)
 * [Setup your git account](Setup-your-git-account)
@@ -18,7 +19,7 @@
 * [SSHFS](SSHFS)
 * [Mattermost](Mattermost)
 * [Comet](Comet-setup)
-* [LXPLUS](LXPLUS)
+
 
 ### Introduction to the framework
 * [Framework workflow](Framework-workflow)
