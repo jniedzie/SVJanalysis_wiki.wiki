@@ -31,6 +31,9 @@ mamba install -c conda-forge coffea"=0.7.22"
 echo -e "\n=== Installing vector ==="
 mamba install -c conda-forge vector
 
+# Force numpy version
+mamba install -c conda-forge numpy==1.23.5
+
 # For plotting
 echo -e "\n=== Installing matplotlib ==="
 mamba install -c conda-forge matplotlib
