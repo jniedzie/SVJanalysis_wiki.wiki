@@ -33,6 +33,8 @@ mamba install -c conda-forge vector
 
 # Force numpy version
 mamba install -c conda-forge numpy==1.23.5
+# Force setuptools version
+mamba install -c conda-forge setuptools==68.2.2
 
 # For plotting
 echo -e "\n=== Installing matplotlib ==="
